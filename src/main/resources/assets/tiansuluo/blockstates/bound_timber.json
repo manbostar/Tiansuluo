@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=y": {
+      "model": "tiansuluo:block/bound_timber"
+    },
+    "axis=x": {
+      "model": "tiansuluo:block/bound_timber_horizontal",
+      "x": 90,
+      "y": 90
+    },
+    "axis=z": {
+      "model": "tiansuluo:block/bound_timber_horizontal",
+      "x": 90
+    }
+  }
+}

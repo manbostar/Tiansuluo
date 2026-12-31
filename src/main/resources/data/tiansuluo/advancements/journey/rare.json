@@ -1,0 +1,44 @@
+{
+  "display": {
+    "icon": {
+      "item": "tiansuluo:moon_fleece"
+    },
+    "title": {
+      "translate": "advancements.tiansuluo.rare.title"
+    },
+    "description": {
+      "translate": "advancements.tiansuluo.rare.description"
+    },
+    "frame": "task",
+    "announce_to_chat": false
+  },
+  "parent": "tiansuluo:journey/nest",
+  "criteria": {
+    "obtain": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "tiansuluo:moon_fleece",
+              "tiansuluo:elastic_fibre",
+              "tiansuluo:spring_joint",
+              "tiansuluo:dense_wadding",
+              "tiansuluo:tiny_tuft",
+              "tiansuluo:silk_lock",
+              "tiansuluo:amber_fat"
+            ]
+          }
+        ],
+        "player": {
+          "type_specific": {
+            "type": "player",
+            "advancements": {
+              "tiansuluo:journey/root": true
+            }
+          }
+        }
+      }
+    }
+  }
+}

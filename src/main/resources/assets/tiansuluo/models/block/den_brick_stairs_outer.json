@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "bottom": "tiansuluo:block/den_bricks",
+    "top": "tiansuluo:block/den_bricks",
+    "side": "tiansuluo:block/den_bricks"
+  }
+}

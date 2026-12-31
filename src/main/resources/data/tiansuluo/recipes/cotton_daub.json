@@ -1,0 +1,22 @@
+{
+  "category": "building",
+  "result": {
+    "item": "tiansuluo:cotton_daub",
+    "count": 16
+  },
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "tiansuluo:brown_cotton"
+    },
+    {
+      "item": "tiansuluo:saliva_bottle"
+    },
+    {
+      "item": "minecraft:dirt"
+    },
+    {
+      "item": "minecraft:dirt"
+    }
+  ]
+}

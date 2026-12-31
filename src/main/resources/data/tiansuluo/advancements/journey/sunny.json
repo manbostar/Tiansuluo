@@ -1,0 +1,38 @@
+{
+  "display": {
+    "icon": {
+      "item": "tiansuluo:sunny_egg"
+    },
+    "title": {
+      "translate": "advancements.tiansuluo.sunny.title"
+    },
+    "description": {
+      "translate": "advancements.tiansuluo.sunny.description"
+    },
+    "frame": "task",
+    "announce_to_chat": false
+  },
+  "parent": "tiansuluo:journey/griddle",
+  "criteria": {
+    "obtain": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "tiansuluo:sunny_egg"
+            ]
+          }
+        ],
+        "player": {
+          "type_specific": {
+            "type": "player",
+            "advancements": {
+              "tiansuluo:journey/root": true
+            }
+          }
+        }
+      }
+    }
+  }
+}

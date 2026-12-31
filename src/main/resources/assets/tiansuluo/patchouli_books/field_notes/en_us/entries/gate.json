@@ -1,0 +1,24 @@
+{
+  "name": "The River Gate",
+  "icon": "minecraft:bell",
+  "category": "tiansuluo:river",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Look for pilgrims near village bells by day. Ask empty-handed for food or offer wheat for a pass. Shears escape fishing nets."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Offer mash or a pass to the captain for ten minutes of passage. Payment stops after alarm. Check the ration barrels for doctrine."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Flank shields. Tide mystics speed up divers. Sidestep the captain’s sparks. The blade reaches five and a half blocks."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "When the captain falls, local troops shed their hats and flee. Other gates still charge tolls."
+    }
+  ]
+}

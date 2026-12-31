@@ -1,0 +1,24 @@
+{
+  "name": "接管与远征",
+  "icon": "minecraft:iron_sword",
+  "category": "tiansuluo:river",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "要接管就别先解契或起义。击败庄官，带上本庄庄印和金属支架，通常四副。村民会获释。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "在钟旁八格内放自己的控制盒，留足空位，持印右键。开机后白天收麦交到门前桶。别拆桶，也别把农田留在未加载的地方。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "给伙伴装剑，选择远征。你打中目标，附近剑士会优先跟打八秒。它们不会跟打玩家、已绑定的伙伴或驯养宠物。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "小心扎堆的大天素罗。打中一只，十六格里的其他大个子也会找出手的那个算账。想单挑，先把它引远一点。"
+    }
+  ]
+}

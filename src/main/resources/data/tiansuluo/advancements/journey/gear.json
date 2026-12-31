@@ -1,0 +1,46 @@
+{
+  "display": {
+    "icon": {
+      "item": "tiansuluo:stride_staff"
+    },
+    "title": {
+      "translate": "advancements.tiansuluo.gear.title"
+    },
+    "description": {
+      "translate": "advancements.tiansuluo.gear.description"
+    },
+    "frame": "goal",
+    "announce_to_chat": false
+  },
+  "parent": "tiansuluo:journey/rare",
+  "criteria": {
+    "obtain": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "tiansuluo:stride_staff",
+              "tiansuluo:quake_maul",
+              "tiansuluo:pocket_chime",
+              "tiansuluo:down_parasol",
+              "tiansuluo:oil_fan",
+              "tiansuluo:living_hook"
+            ]
+          }
+        ],
+        "player": {
+          "type_specific": {
+            "type": "player",
+            "advancements": {
+              "tiansuluo:journey/root": true
+            }
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "experience": 15
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Two Ledgers",
+  "icon": "minecraft:wheat",
+  "category": "tiansuluo:river",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The middle building is the granary. Porters heal the steward with wheat from the outside barrel. The deed is inside."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Ring the yard bell with the deed to free tenants directly. For revolt, keep the deed and use paper on the indoor barrel."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Sneak empty-handed at the clerk and take the secret book. Before victory or release, bring both local books and use the secret one on the bell at noon."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "After release, empty the wheat barrel and weaken the steward to 28%. Accept surrender empty-handed. See $(l:command)Taking Command$(/l)."
+    }
+  ]
+}

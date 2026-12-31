@@ -1,0 +1,155 @@
+{
+  "format_version": "1.12.0",
+  "minecraft:geometry": [
+    {
+      "description": {
+        "identifier": "geometry.tiansuluo_gun",
+        "texture_width": 512,
+        "texture_height": 512,
+        "visible_bounds_width": 2,
+        "visible_bounds_height": 2,
+        "visible_bounds_offset": [
+          0,
+          0.5,
+          0
+        ]
+      },
+      "bones": [
+        {
+          "name": "root",
+          "pivot": [
+            -0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "name": "body",
+          "pivot": [
+            -0.0,
+            0.15500000000000003,
+            0.05
+          ],
+          "parent": "root"
+        },
+        {
+          "name": "belly",
+          "pivot": [
+            -0.0,
+            1.78,
+            0.05
+          ],
+          "parent": "body"
+        },
+        {
+          "name": "neck",
+          "pivot": [
+            -0.0,
+            3.2487500000000002,
+            0.05
+          ],
+          "parent": "body"
+        },
+        {
+          "name": "head",
+          "pivot": [
+            -0.0,
+            3.36125,
+            0.05
+          ],
+          "parent": "neck"
+        },
+        {
+          "name": "hood",
+          "pivot": [
+            -0.0,
+            5.03,
+            0.05
+          ],
+          "parent": "head"
+        },
+        {
+          "name": "face",
+          "pivot": [
+            -0.0,
+            4.90462,
+            -1.86625
+          ],
+          "parent": "head"
+        },
+        {
+          "name": "fringe",
+          "pivot": [
+            -0.0,
+            6.330395,
+            -1.86625
+          ],
+          "parent": "head"
+        },
+        {
+          "name": "curl_left",
+          "pivot": [
+            -1.69494,
+            4.997895000000001,
+            -1.9346875
+          ],
+          "parent": "head"
+        },
+        {
+          "name": "curl_right",
+          "pivot": [
+            1.69494,
+            4.997895000000001,
+            -1.9346875
+          ],
+          "parent": "head"
+        },
+        {
+          "name": "outlet",
+          "pivot": [
+            0,
+            1.19,
+            -2.42
+          ],
+          "parent": "body"
+        },
+        {
+          "name": "foot_left",
+          "pivot": [
+            -1.29,
+            0.72625,
+            -1.57
+          ],
+          "parent": "root"
+        },
+        {
+          "name": "foot_right",
+          "pivot": [
+            1.29,
+            0.72625,
+            -1.57
+          ],
+          "parent": "root"
+        },
+        {
+          "name": "grip",
+          "pivot": [
+            0,
+            5.21,
+            2.25
+          ],
+          "parent": "root"
+        },
+        {
+          "name": "trigger",
+          "pivot": [
+            0,
+            4.75,
+            3.37
+          ],
+          "parent": "grip"
+        }
+      ]
+    }
+  ]
+}

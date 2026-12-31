@@ -1,0 +1,21 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:iron_sword"
+    },
+    "title": {
+      "translate": "advancements.tiansuluo.assist.title"
+    },
+    "description": {
+      "translate": "advancements.tiansuluo.assist.description"
+    },
+    "frame": "task",
+    "announce_to_chat": false
+  },
+  "parent": "tiansuluo:journey/root",
+  "criteria": {
+    "action": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

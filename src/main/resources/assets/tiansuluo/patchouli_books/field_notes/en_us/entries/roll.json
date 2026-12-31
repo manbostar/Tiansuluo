@@ -1,0 +1,18 @@
+{
+  "name": "Kick and Roll",
+  "category": "tiansuluo:collection",
+  "icon": "minecraft:leather_boots",
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Walk into a still head to roll it away. Step on a crawling one and it squashes with a little cry.$(br2)Sneak to pass without kicking it.",
+      "title": "A Gentle Tap"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Punch with an empty hand to aim a kick. Sprint for more power. Bounce it off a wall or hit a second head.$(br2)Each kick buys about 30 seconds. Weapons destroy it. See $(l:heads)Two Heads$() to collect it.",
+      "title": "Bank Shot"
+    }
+  ]
+}

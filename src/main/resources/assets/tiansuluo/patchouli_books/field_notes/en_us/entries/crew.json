@@ -1,0 +1,68 @@
+{
+  "name": "Work crews",
+  "category": "tiansuluo:farm",
+  "icon": "tiansuluo:control_box",
+  "sortnum": 19,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "16 workers",
+      "text": "Use the box to see jobs, tools and shifts. New boxes run directly. Existing ones keep redstone mode. Pause all before changing direction, length, slope or removing a worker."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Assign",
+      "text": "Sneak-use a card in air to clear it, then sneak-use it on your box. Put a tool in the offhand and use the card on an adult. Mark fences or a pair of barrels only for those jobs."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Storage",
+      "text": "Face the heading. Put ore storage on the left, stone on the right, crops behind. Use barrels above for input and below for miscellaneous goods. Keep all adjacent. Green means connected. Turning changes ports."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Excavation",
+      "text": "Leave a standing space ahead. Picks clear stone and exposed side ores, shovels clear soil. Assign a torch as a badge and stock torches above. The lighter places one at block two and every six after."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Halt",
+      "text": "Classic tunnels are one wide and two tall. Stairs descend every third block. Lava, water, loose ceilings, gaps or protected materials halt work. Pause and fix hazards or missing storage."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Four fields",
+      "text": "Select the box, then two fence corners. Assign a hoe per field. Choose fresh corners within 32 blocks for each field. The top supplies seeds and the rear takes crops. Optional local barrels override output."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Sort",
+      "text": "Select just the box, then assign with an empty offhand. Sorters move up to 16 items from the top per cycle. Torches stay. Seeds get sorted too, so use a separate farm box."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Expedition",
+      "text": "Clear the card, equip a sword offhand and assign a hire or partner. They follow you and prefer recent attackers. Braced workers need a loaded controller."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Blueprint",
+      "text": "Pause. Select heading, length and clear width × height. Level bores can reach 256 blocks in 16-row sections. Clear an entrance in front of the box."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Crew of 16",
+      "text": "Try 8 picks, 1 shovel, 1 scout, 3 builders, 1 lighter and 2 haulers. Pause and switch a pick to Scout for exposed wall, ceiling and floor ores."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Surfaces",
+      "text": "Assign builders with stone bricks. Supply blocks and blue ice above. Cobble fills natural floor gaps. Ice covers up to three middle lanes. Required lighting waits for a lighter."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Inspection",
+      "text": "Amber means solid. Stock includes ore, rock and miscellaneous bins. Mark the box and two barrels for hauling. Edits reset totals. Recheck preserves yield. Keep the box loaded."
+    }
+  ]
+}

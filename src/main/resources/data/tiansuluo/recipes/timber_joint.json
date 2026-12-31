@@ -1,0 +1,22 @@
+{
+  "category": "building",
+  "result": {
+    "item": "tiansuluo:timber_joint",
+    "count": 4
+  },
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "tiansuluo:bound_timber"
+    },
+    {
+      "item": "tiansuluo:bound_timber"
+    },
+    {
+      "item": "tiansuluo:bound_timber"
+    },
+    {
+      "item": "tiansuluo:bound_timber"
+    }
+  ]
+}

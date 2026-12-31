@@ -1,0 +1,18 @@
+{
+  "name": "带什么去村里",
+  "category": "tiansuluo:farm",
+  "icon": "minecraft:emerald",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "在新手屠夫那里，看看能不能用 12 颗金黄卵球换 1 颗绿宝石。$(br2)升到学徒后，留意 8 个天素罗碎块的收购单。可以多问几位屠夫。",
+      "title": "屠夫收什么"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "新手皮匠可能收 16 个天素罗绒团，学徒可能收 4 块硬化毡材。每笔给 1 颗绿宝石，价格会随折扣和需求变化。$(br2)缺材料可以先看$(l:wool)剪毛与收棕棉$()，再看$(l:felt)毡化工序$()。",
+      "title": "皮匠收什么"
+    }
+  ]
+}

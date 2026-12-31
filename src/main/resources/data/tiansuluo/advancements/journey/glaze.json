@@ -1,0 +1,41 @@
+{
+  "display": {
+    "icon": {
+      "item": "tiansuluo:triple_glaze"
+    },
+    "title": {
+      "translate": "advancements.tiansuluo.glaze.title"
+    },
+    "description": {
+      "translate": "advancements.tiansuluo.glaze.description"
+    },
+    "frame": "challenge",
+    "announce_to_chat": true
+  },
+  "parent": "tiansuluo:journey/plate",
+  "criteria": {
+    "obtain": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "tiansuluo:triple_glaze"
+            ]
+          }
+        ],
+        "player": {
+          "type_specific": {
+            "type": "player",
+            "advancements": {
+              "tiansuluo:journey/root": true
+            }
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "experience": 50
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "name": "Variants & Faces",
+  "category": "tiansuluo:farm",
+  "icon": "tiansuluo:tiansuluo_spawn_egg",
+  "sortnum": 12,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Nine wild traits",
+      "text": "By default 16% of wild spawns and 24% of ordinary or unmarked hatches get one of nine traits, equally likely. Find nine singles and ten classic crosses in the den tab. Search by trait for all crosses."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Ears and scarves",
+      "text": "Long tongues tuck away when chewing, carrying or crying. Mice have round ears, paws and a moving pink tail.$(br2)Albinos have white fleece, pale hair and pink feet. Round ones wear a pink scarf."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Catch their eye",
+      "text": "Stand in sight within five blocks. Hold a flower for hearts, a diamond or emerald for stars, or shears for surprise. An axe or whip earns a wary glance.$(br2)Keep the other hand empty. Looking costs no items."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "A bite to eat",
+      "text": "Show wheat to a hungry adult. Feed it to see puffed cheeks and a happy face. A crop thief looks smug instead.$(br2)Mud stains wash away in water. Distress, pleading and brace pain take priority."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Small and quiet",
+      "text": "Mice are 80% sized and 40% faster. They duck through short, straight, dry half-block gaps and fold their ears in fright. Wild mice may steal food off the ground. Mouse tops launch fast but slow quickly."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fetch a sample",
+      "text": "Set a mouse or long tongue to follow. Hold a sample offhand to filter drops, or leave that hand empty. Mice search ten blocks and haul up to 16. Long tongues favor ore and take up to eight. Leave inventory space."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Across a fence",
+      "text": "Show food to a long tongue. It can reach five blocks for food through fences, but walls block it. On duty it can harvest at range, collect ore drops on tunnel runs and tug foes closer in combat."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "First clutch",
+      "text": "Feed one adult wheat or fish. Collect the eggs after three seconds. Nest for a minute. Use a feather on a plush, or use moon fleece in air with a marked egg offhand. Sneak for a short report."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Three generations",
+      "text": "Read from grandparent to parent to offspring. One to three traits give tiers I to III. Each egg keeps the set, adds, loses or swaps one trait. Odds on an egg predict its own future offspring."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Inheritance",
+      "text": "At full stability, tier I or II defaults to 70% same, 15% add, 10% lose, 5% swap. Stability falls by 8 per generation. Lower stability favors change. Tier III swaps instead of adding. The panel uses server settings."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Trade-offs",
+      "text": "Mice run fast but lose 20% max health. Tongues recoil on hit. Round plushes resist knockback but climb slowly. Albinos dislike glare. Shear adults for 0–2 extra fluff and 1–3 moon fleece or fibers per matching trait. Both can drop."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tiansuluo:living_hook",
+      "text": "Use to pull loot or a foe, or snag a block to move toward it. Range is fourteen blocks. Watch your landing."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Harvesting traits",
+      "text": "Giant and Dwarf exclude each other. Keep up to three traits. Shear an adult for its tier in each new material. An unshorn adult drops one of each in ordinary combat. No death drops from babies or fire. Check the recipe book."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tiansuluo:stride_staff",
+      "text": "Manyfoot yields Spring Joint. Use on solid ground to leap forward and up. Check the landing. Falling can still hurt."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tiansuluo:quake_maul",
+      "text": "Giant yields Dense Wadding. Use on the ground to launch grounded foes within 4 blocks. Requires line of sight. Leaves terrain intact."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tiansuluo:pocket_chime",
+      "text": "Dwarf yields Tiny Tuft. Use to gather drops within 8 blocks. Hold a sample in the other hand to filter. Up to 16 stacks. Skips renamed items and other players’ drops."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tiansuluo:down_parasol",
+      "text": "Longcoat yields Cloud Silk. Use even in midair for 6 seconds of Slow Falling. Unlike a wet coat, the parasol works in rain."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tiansuluo:oil_fan",
+      "text": "Oilrich yields Amber Tallow. Use to ignite foes in a 6-block cone. Leaves terrain intact. Burns for 5 seconds."
+    }
+  ]
+}

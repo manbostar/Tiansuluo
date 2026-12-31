@@ -1,0 +1,29 @@
+{
+  "name": "工作牌",
+  "category": "tiansuluo:farm",
+  "icon": "tiansuluo:work_card",
+  "sortnum": 16,
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "title": "工作牌",
+      "text": "潜行依次点两只普通木桶，相隔不超 16 格。再点成体。潜行对空清空，站着对空查爱虐值。",
+      "recipe": "tiansuluo:work_card"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "第一次上工",
+      "text": "在平地放两只桶，相隔 8 格。起点放 16 个土豆。手持工作牌右键普通成体，确认上工才扣一份糊糊。每班五分钟，每趟八件。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "等一下，别走",
+      "text": "潜行空手右键查看面板。待命后可取回货物。目标满仓则退回起点。解除关系会结束余班。主人离线暂停，不跨维度传送。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "谁能签约",
+      "text": "找自由、健康的普通成体。地穴值守者、小小和头领不签约。危险时先避险，吃撑、被电或受重伤也会停工。"
+    }
+  ]
+}

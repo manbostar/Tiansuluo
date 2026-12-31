@@ -1,0 +1,13 @@
+{
+  "category": "building",
+  "result": {
+    "item": "tiansuluo:shrimp_mash",
+    "count": 4
+  },
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "tiansuluo:shrimp_mash_block"
+    }
+  ]
+}

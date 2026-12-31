@@ -1,0 +1,31 @@
+{
+  "name": "金属支架",
+  "category": "tiansuluo:farm",
+  "icon": "tiansuluo:metal_brace",
+  "sortnum": 17,
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "title": "金属支架",
+      "text": "持支架右键自由成体，长按两秒。背部开缝，植入后缝合，约六秒。支架会让它一直流泪，拆除后恢复。",
+      "recipe": "tiansuluo:metal_brace"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "控制盒",
+      "text": "工作牌潜行选盒和两桶。每盒十六只，两桶距盒 32 格内。空手右键打开$(l:crew)工队监视器$()。",
+      "recipe": "tiansuluo:control_box"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "维护与拆卸",
+      "text": "待命并清货后，维护包恢复 25 耐久。潜行用剪刀拆架，磨损保留。",
+      "recipe": "tiansuluo:repair_kit"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "红石和风险",
+      "text": "断电停止接新货。1–14 每趟 10 件，每八趟磨损 1。15 每趟 16 件，磨损 1。过热 100 停到 40。抵触满时拒工，休息或喂食安抚。比较器读数为 0、4、8、15。"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "四顿饭的变化",
+  "category": "tiansuluo:farm",
+  "icon": "minecraft:wheat",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "text": "右键喂普通成体小麦、胡萝卜、甜菜、生或烤马铃薯、熟鳕鱼、熟鲑鱼。每隔一秒半喂一顿，每顿胖一档。$(br2)吃撑后先让它休息。棕棉的收法见$(l:wool)剪毛与收棕棉$()。",
+      "item": "minecraft:wheat",
+      "title": "喂食与偷吃"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "原样 → 微胖 → 肥胖 → 大胖 → 吃撑。$(br2)第三顿后只剩一半移速。吃到第四顿就坐下，约十五秒后起来。挨打或落水会提前醒来，少收一份棕棉。$(br2)它也会偷吃附近的成熟庄稼，吃完只剩一株幼苗。",
+      "title": "吃撑了！"
+    }
+  ]
+}

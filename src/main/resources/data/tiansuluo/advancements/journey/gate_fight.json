@@ -1,0 +1,21 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:bell"
+    },
+    "title": {
+      "translate": "advancements.tiansuluo.gate_fight.title"
+    },
+    "description": {
+      "translate": "advancements.tiansuluo.gate_fight.description"
+    },
+    "frame": "task",
+    "announce_to_chat": false
+  },
+  "parent": "tiansuluo:journey/root",
+  "criteria": {
+    "action": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

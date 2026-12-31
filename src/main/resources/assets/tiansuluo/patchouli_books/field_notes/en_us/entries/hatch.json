@@ -1,0 +1,29 @@
+{
+  "name": "Hatching",
+  "category": "tiansuluo:field",
+  "icon": "tiansuluo:roe_egg",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "text": "Feed an adult cod, salmon or a baked potato. Look behind it for 1–2 eggs 3 seconds after hearts appear. During the 4-minute laying cooldown regular adults still gain weight from cooked fish or baked potatoes.",
+      "item": "tiansuluo:roe_egg",
+      "title": "Golden Egg"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Use an egg on the top of a solid block. Stay nearby for one minute. A shaking shell means it is about to hatch.$(br2)Throwing it gives only a 25% chance. Remove its support to collect it instead.",
+      "title": "A Safe Hatch"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Hatchlings follow nearby adults and look for safety when startled. They do not join a flank attack.$(br2)Growth takes about 20 minutes in a ticking area. Fish or baked potatoes speed it up.",
+      "title": "Growing Up"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Outside Peaceful, a hatched youngster has a 2% chance to become a leader. Leave room for it.$(br2)It remembers recent attacks for a minute and may rally the flock against the offender if still in sight.",
+      "title": "A New Leader"
+    }
+  ]
+}

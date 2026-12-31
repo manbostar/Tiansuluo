@@ -1,0 +1,15 @@
+{
+  "name": "book.tiansuluo.field_notes",
+  "landing_text": "book.tiansuluo.welcome",
+  "subtitle": "book.tiansuluo.subtitle",
+  "use_resource_pack": true,
+  "model": "tiansuluo:field_notes",
+  "creative_tab": "minecraft:tools_and_utilities",
+  "show_progress": false,
+  "show_toasts": false,
+  "text_overflow_mode": "resize",
+  "header_color": "803a1f",
+  "text_color": "392722",
+  "link_color": "995120",
+  "link_hover_color": "b33317"
+}

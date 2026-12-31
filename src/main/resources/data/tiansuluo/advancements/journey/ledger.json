@@ -1,0 +1,21 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:book"
+    },
+    "title": {
+      "translate": "advancements.tiansuluo.ledger.title"
+    },
+    "description": {
+      "translate": "advancements.tiansuluo.ledger.description"
+    },
+    "frame": "task",
+    "announce_to_chat": false
+  },
+  "parent": "tiansuluo:journey/root",
+  "criteria": {
+    "action": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

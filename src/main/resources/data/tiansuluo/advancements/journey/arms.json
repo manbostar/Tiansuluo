@@ -1,0 +1,61 @@
+{
+  "display": {
+    "icon": {
+      "item": "tiansuluo:tiansuluo_sword"
+    },
+    "title": {
+      "translate": "advancements.tiansuluo.arms.title"
+    },
+    "description": {
+      "translate": "advancements.tiansuluo.arms.description"
+    },
+    "frame": "challenge",
+    "announce_to_chat": true
+  },
+  "parent": "tiansuluo:journey/hard",
+  "criteria": {
+    "tiansuluo_sword": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "tiansuluo:tiansuluo_sword"
+            ]
+          }
+        ],
+        "player": {
+          "type_specific": {
+            "type": "player",
+            "advancements": {
+              "tiansuluo:journey/root": true
+            }
+          }
+        }
+      }
+    },
+    "tiansuluo_gun": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "tiansuluo:tiansuluo_gun"
+            ]
+          }
+        ],
+        "player": {
+          "type_specific": {
+            "type": "player",
+            "advancements": {
+              "tiansuluo:journey/root": true
+            }
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "experience": 50
+  }
+}

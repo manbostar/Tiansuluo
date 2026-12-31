@@ -1,0 +1,14 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "tiansuluo:item/sunny_egg"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "tiansuluo:plain": 1
+      },
+      "model": "tiansuluo:item/plain_egg"
+    }
+  ]
+}

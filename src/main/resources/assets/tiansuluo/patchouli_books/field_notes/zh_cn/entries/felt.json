@@ -1,0 +1,28 @@
+{
+  "name": "毡化工序",
+  "category": "tiansuluo:workshop",
+  "icon": "tiansuluo:soaked_felt",
+  "sortnum": 9,
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "text": "水桶、木炭、骨粉各一份。用木炭，普通煤炭不行。水桶会装满碱液。",
+      "recipe": "tiansuluo:alkali_bucket"
+    },
+    {
+      "type": "patchouli:crafting",
+      "text": "两团绒毛加碱液和牛奶，拌成浸润毡团。两个空桶都能拿回来。",
+      "recipe": "tiansuluo:soaked_felt"
+    },
+    {
+      "type": "patchouli:crafting",
+      "text": "赶时间就加一个铁锭直接压制。铁锭会消耗掉。",
+      "recipe": "tiansuluo:hardened_felt_from_pressing"
+    },
+    {
+      "type": "patchouli:smelting",
+      "text": "省铁就用炉子。烟熏炉也行。试试拿$(l:wool)棕色棉花$()当燃料。",
+      "recipe": "tiansuluo:hardened_felt_from_smelting"
+    }
+  ]
+}

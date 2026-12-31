@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "tiansuluo:block/rotisserie",
+      "y": 0
+    },
+    "facing=east": {
+      "model": "tiansuluo:block/rotisserie",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "tiansuluo:block/rotisserie",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "tiansuluo:block/rotisserie",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "ingredient": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "tiansuluo:soaked_felt"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "tiansuluo:hardened_felt_from_pressing",
+      "tiansuluo:hardened_felt_from_smelting",
+      "tiansuluo:hardened_felt_from_smoking"
+    ]
+  }
+}

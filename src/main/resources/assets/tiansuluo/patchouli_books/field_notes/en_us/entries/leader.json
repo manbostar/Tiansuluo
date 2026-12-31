@@ -1,0 +1,19 @@
+{
+  "name": "Leader Spoils",
+  "category": "tiansuluo:collection",
+  "icon": "tiansuluo:big_tiansuluo_rug",
+  "sortnum": 8,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "text": "A leader has a 1 in 4 chance to drop a rug. Leave a 3 by 3 clearing. Its head faces you. Break the center to move it.",
+      "item": "tiansuluo:big_tiansuluo_rug",
+      "title": "Leader Rug"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "With mob loot enabled, each leader drops a top core and whip leather. Both resist explosions. Make a $(l:top)top and whip$().$(br2)The large head is a separate collectible. Sneak up to it.",
+      "title": "Two Keepsakes"
+    }
+  ]
+}

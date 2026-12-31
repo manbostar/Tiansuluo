@@ -1,0 +1,28 @@
+{
+  "name": "Making Felt",
+  "category": "tiansuluo:workshop",
+  "icon": "tiansuluo:soaked_felt",
+  "sortnum": 9,
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "text": "Use charcoal, bone meal and a water bucket. Regular coal will not work.",
+      "recipe": "tiansuluo:alkali_bucket"
+    },
+    {
+      "type": "patchouli:crafting",
+      "text": "Mix two tufts with milk and alkali. Keep both empty buckets.",
+      "recipe": "tiansuluo:soaked_felt"
+    },
+    {
+      "type": "patchouli:crafting",
+      "text": "In a hurry? Press the wet felt with an iron ingot. It consumes the ingot.",
+      "recipe": "tiansuluo:hardened_felt_from_pressing"
+    },
+    {
+      "type": "patchouli:smelting",
+      "text": "Save iron at a furnace or smoker. Try $(l:wool)brown cotton$() as fuel.",
+      "recipe": "tiansuluo:hardened_felt_from_smelting"
+    }
+  ]
+}

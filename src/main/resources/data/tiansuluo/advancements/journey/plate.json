@@ -1,0 +1,38 @@
+{
+  "display": {
+    "icon": {
+      "item": "tiansuluo:serving_plate"
+    },
+    "title": {
+      "translate": "advancements.tiansuluo.plate.title"
+    },
+    "description": {
+      "translate": "advancements.tiansuluo.plate.description"
+    },
+    "frame": "task",
+    "announce_to_chat": false
+  },
+  "parent": "tiansuluo:journey/griddle",
+  "criteria": {
+    "obtain": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "tiansuluo:serving_plate"
+            ]
+          }
+        ],
+        "player": {
+          "type_specific": {
+            "type": "player",
+            "advancements": {
+              "tiansuluo:journey/root": true
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "category": "building",
+  "result": {
+    "item": "tiansuluo:den_bricks",
+    "count": 4
+  },
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "tiansuluo:cotton_daub"
+    },
+    {
+      "item": "tiansuluo:cotton_daub"
+    },
+    {
+      "item": "tiansuluo:cotton_daub"
+    },
+    {
+      "item": "tiansuluo:cotton_daub"
+    }
+  ]
+}

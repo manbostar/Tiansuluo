@@ -1,0 +1,34 @@
+{
+  "name": "第一次见面",
+  "category": "tiansuluo:field",
+  "icon": "tiansuluo:tiansuluo_spawn_egg",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "text": "去明亮的平原、草甸或河岸找。它们常常两到四只结伴。",
+      "entity": "tiansuluo:tiansuluo",
+      "name": "小天素罗",
+      "rotate": false,
+      "default_rotation": 15
+    },
+    {
+      "type": "patchouli:entity",
+      "text": "有人靠近就板起脸。它平时中立，挨打或见同伴挨打才会反击。",
+      "entity": "tiansuluo:big_tiansuluo",
+      "name": "大天素罗",
+      "rotate": false,
+      "default_rotation": 15
+    },
+    {
+      "type": "patchouli:text",
+      "text": "四周没有头领，受惊的一群会分头逃跑。$(br2)一只普通成体落单，生命低于三成时，会跪下磕头。同伴一回来，它就起身。$(br2)着火时它只顾逃命。把围栏和木屋分开，别让火一路烧回家。",
+      "title": "看一眼再靠近"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "头领能叫来 16 格内的普通成体。看见它们先聚拢再分开，小心两侧。$(br2)头领后仰、头顶冒出怒气时，赶紧横移。它蓄力约一秒，打的是正面。$(br2)不想打就拉开距离，找块石头挡住视线。",
+      "title": "头锤有前兆"
+    }
+  ]
+}

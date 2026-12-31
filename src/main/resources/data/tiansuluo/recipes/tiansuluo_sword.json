@@ -1,0 +1,34 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    {
+      "item": "tiansuluo:hardened_felt"
+    },
+    {
+      "item": "tiansuluo:hardened_felt"
+    },
+    {
+      "item": "tiansuluo:hardened_felt"
+    },
+    {
+      "item": "tiansuluo:hardened_felt"
+    },
+    {
+      "item": "tiansuluo:hardened_felt"
+    },
+    {
+      "item": "tiansuluo:roe_egg"
+    },
+    {
+      "item": "minecraft:redstone"
+    },
+    {
+      "item": "minecraft:iron_ingot"
+    }
+  ],
+  "result": {
+    "item": "tiansuluo:tiansuluo_sword",
+    "count": 1
+  }
+}

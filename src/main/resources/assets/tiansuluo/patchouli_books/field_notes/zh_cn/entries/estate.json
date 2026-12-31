@@ -1,0 +1,24 @@
+{
+  "name": "柳汊庄的两本账",
+  "icon": "minecraft:wheat",
+  "category": "tiansuluo:river",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "面对田边三间房，中间是粮仓。门前桶收麦，挑担众拿麦给庄官回血。抢走存粮就能断供。屋里另有庄契桶。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "直接解救：持庄契右键晒场大钟。想发动起义就先留着庄契，用纸右键屋里的庄契桶抄正账。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "潜行空手右键账房上座，捡私账。庄官还在、佃户尚未解契时，带同庄正账，午时手持私账右键大钟。部分守军会倒戈。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "解契后清空粮桶，把庄官压到不足三成血，等它求和再空手接印。接管另走一条路，详见$(l:command)接管与远征$(/l)。"
+    }
+  ]
+}

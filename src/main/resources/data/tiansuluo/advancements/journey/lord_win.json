@@ -1,0 +1,24 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:golden_carrot"
+    },
+    "title": {
+      "translate": "advancements.tiansuluo.lord_win.title"
+    },
+    "description": {
+      "translate": "advancements.tiansuluo.lord_win.description"
+    },
+    "frame": "challenge",
+    "announce_to_chat": true
+  },
+  "parent": "tiansuluo:journey/root",
+  "criteria": {
+    "action": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 50
+  }
+}

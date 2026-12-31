@@ -1,0 +1,81 @@
+{
+  "display": {
+    "icon": {
+      "item": "tiansuluo:honey_pie"
+    },
+    "title": {
+      "translate": "advancements.tiansuluo.picnic.title"
+    },
+    "description": {
+      "translate": "advancements.tiansuluo.picnic.description"
+    },
+    "frame": "goal",
+    "announce_to_chat": false
+  },
+  "parent": "tiansuluo:journey/root",
+  "criteria": {
+    "shrimp_cake": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "tiansuluo:shrimp_cake"
+            ]
+          }
+        ],
+        "player": {
+          "type_specific": {
+            "type": "player",
+            "advancements": {
+              "tiansuluo:journey/root": true
+            }
+          }
+        }
+      }
+    },
+    "honey_pie": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "tiansuluo:honey_pie"
+            ]
+          }
+        ],
+        "player": {
+          "type_specific": {
+            "type": "player",
+            "advancements": {
+              "tiansuluo:journey/root": true
+            }
+          }
+        }
+      }
+    },
+    "fish_wrap": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "tiansuluo:fish_wrap"
+            ]
+          }
+        ],
+        "player": {
+          "type_specific": {
+            "type": "player",
+            "advancements": {
+              "tiansuluo:journey/root": true
+            }
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "experience": 15
+  }
+}

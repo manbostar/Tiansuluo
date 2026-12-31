@@ -1,0 +1,18 @@
+{
+  "category": "building",
+  "result": {
+    "item": "tiansuluo:den_brick_stairs",
+    "count": 4
+  },
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "b  ",
+    "bb ",
+    "bbb"
+  ],
+  "key": {
+    "b": {
+      "item": "tiansuluo:den_bricks"
+    }
+  }
+}

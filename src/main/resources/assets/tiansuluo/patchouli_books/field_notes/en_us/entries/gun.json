@@ -1,0 +1,18 @@
+{
+  "name": "Living Gun",
+  "category": "tiansuluo:workshop",
+  "icon": "tiansuluo:tiansuluo_gun",
+  "sortnum": 11,
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "text": "Hold use to fire. After 16 shots it cries and cools for 3 seconds. Try short bursts.",
+      "recipe": "tiansuluo:tiansuluo_gun"
+    },
+    {
+      "type": "patchouli:crafting",
+      "text": "An egg and gunpowder make 8 rounds. Impacts damage blocks. Test away from home.",
+      "recipe": "tiansuluo:roe_ammo"
+    }
+  ]
+}

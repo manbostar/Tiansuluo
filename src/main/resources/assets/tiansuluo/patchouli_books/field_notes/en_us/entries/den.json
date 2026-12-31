@@ -1,0 +1,78 @@
+{
+  "name": "Burrow Building",
+  "category": "tiansuluo:workshop",
+  "icon": "tiansuluo:hatching_nest",
+  "sortnum": 13,
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tiansuluo:shrimp_mash",
+      "text": "Cooked cod or salmon works. Feed an adult and use a glass bottle on it. Collect once per helping."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tiansuluo:shrimp_mash_block",
+      "text": "Pack four helpings together for the pantry. Craft the block back into four."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tiansuluo:cotton_daub",
+      "text": "Bind two dirt blocks with saliva and brown cotton from digestion. Get sixteen blocks and keep the bottle."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tiansuluo:den_bricks",
+      "text": "Use daub on broad walls and bricks as a plinth. Four daub make four bricks."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tiansuluo:den_brick_stairs",
+      "text": "Use stairs on slopes or upside down in arches. Keep two blocks wide and three clear for a leader."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tiansuluo:den_brick_slab",
+      "text": "Stack two for a full block. Use half steps in side passages."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tiansuluo:den_brick_wall",
+      "text": "Low walls connect automatically. Leave a way into the nursery."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tiansuluo:bound_timber",
+      "text": "Click the top for a post or a side for a beam. Keep posts outside the opening."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tiansuluo:timber_joint",
+      "text": "Put a cross-lashed joint where beams meet. Its pattern faces all six ways."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tiansuluo:nest_thatch",
+      "text": "Woven on top and straw on the sides. Use for floors and bedding."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tiansuluo:nest_mat",
+      "text": "Use mats on floors and in sleeping areas. Put nests on a solid floor."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tiansuluo:hatching_nest",
+      "text": "Use a golden egg on top. One egg per nest, about one minute to hatch. Breaking the nest returns the egg."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tiansuluo:egg_glow",
+      "text": "Recess a light in the lintel or wall. Light level 14. This lamp never hatches."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Joining Rooms",
+      "text": "Leave a two-by-three opening between rooms. Clear test mobs and eggs and disable entity saving in the structure block."
+    }
+  ]
+}

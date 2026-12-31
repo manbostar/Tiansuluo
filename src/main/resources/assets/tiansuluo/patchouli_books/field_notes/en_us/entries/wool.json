@@ -1,0 +1,20 @@
+{
+  "name": "Shearing",
+  "category": "tiansuluo:farm",
+  "icon": "tiansuluo:tiansuluo_fluff",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "text": "Use shears without sneaking. Babies yield one tuft, adults two, fat adults three. Leaders resist shears. Babies turn peach and adults cream. Feed two meals for regrowth.",
+      "item": "tiansuluo:tiansuluo_fluff",
+      "title": "Shear Upright"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "text": "After a fourth meal, wait 15 seconds and then a minute per drop, up to 3. Ripen a crop instantly or smelt 16 items per piece.",
+      "item": "tiansuluo:brown_cotton",
+      "title": "Brown Cotton"
+    }
+  ]
+}

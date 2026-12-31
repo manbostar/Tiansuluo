@@ -1,0 +1,78 @@
+{
+  "name": "地穴建材与孵卵巢",
+  "category": "tiansuluo:workshop",
+  "icon": "tiansuluo:hatching_nest",
+  "sortnum": 13,
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tiansuluo:shrimp_mash",
+      "text": "熟鳕鱼或熟鲑鱼都行。喂普通成体后，换玻璃瓶右键接口水。一份接一瓶，没接完不会再吃。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tiansuluo:shrimp_mash_block",
+      "text": "四份压一块，放进合成栏可拆回四份。适合堆在粮仓。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tiansuluo:cotton_daub",
+      "text": "把消化排出的棕色棉花和口水拌进两块泥土。一瓶做十六块，空瓶退回。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tiansuluo:den_bricks",
+      "text": "用涎土填大面，泥砖做墙脚。四块涎土压四块砖。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tiansuluo:den_brick_stairs",
+      "text": "正放做下坡，倒放做门洞。大哥要走的主通道至少两格宽、三格净高。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tiansuluo:den_brick_slab",
+      "text": "两块叠成整格。主路铺满，侧洞用半格做高差。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tiansuluo:den_brick_wall",
+      "text": "矮墙会自动连接，适合围住育儿角。记得留出入口。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tiansuluo:bound_timber",
+      "text": "点顶面竖放当柱，点侧面横放当梁。门框两侧放在通道外。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tiansuluo:timber_joint",
+      "text": "在梁柱交叉处换成绳结梁头。十字纹从每一面都能看见。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tiansuluo:nest_thatch",
+      "text": "编草块顶面是交错编纹，侧面能看见草茎。可当地板和卧铺。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tiansuluo:nest_mat",
+      "text": "薄草席适合铺睡窝和走道。孵卵巢直接放在整格地板上。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tiansuluo:hatching_nest",
+      "text": "用金黄卵球右键巢内，约一分钟孵化。每巢一枚，提前拆巢会退回卵球。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tiansuluo:egg_glow",
+      "text": "把灯嵌进门楣或墙面，亮度十四。灯只照明，不会孵出小小。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "拼接房间",
+      "text": "模块门洞建议留两格宽、三格高。钟和旗可以先放原版的。结构方块保存前清掉测试生物和卵球，关闭保存实体。"
+    }
+  ]
+}

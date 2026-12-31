@@ -1,0 +1,24 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:written_book"
+    },
+    "title": {
+      "translate": "advancements.tiansuluo.revolt.title"
+    },
+    "description": {
+      "translate": "advancements.tiansuluo.revolt.description"
+    },
+    "frame": "challenge",
+    "announce_to_chat": true
+  },
+  "parent": "tiansuluo:journey/ledger",
+  "criteria": {
+    "action": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 50
+  }
+}

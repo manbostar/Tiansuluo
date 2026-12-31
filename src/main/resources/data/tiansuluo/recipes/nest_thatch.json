@@ -1,0 +1,19 @@
+{
+  "category": "building",
+  "result": {
+    "item": "tiansuluo:nest_thatch",
+    "count": 6
+  },
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:wheat"
+    },
+    {
+      "item": "minecraft:wheat"
+    },
+    {
+      "item": "tiansuluo:tiansuluo_fluff"
+    }
+  ]
+}

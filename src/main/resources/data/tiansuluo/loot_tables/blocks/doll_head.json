@@ -1,0 +1,37 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "tiansuluo:doll_head",
+          "functions": [
+            {
+              "function": "minecraft:copy_state",
+              "block": "tiansuluo:doll_head",
+              "properties": [
+                "leader"
+              ],
+              "conditions": [
+                {
+                  "condition": "minecraft:block_state_property",
+                  "block": "tiansuluo:doll_head",
+                  "properties": {
+                    "leader": "true"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ]
+    }
+  ]
+}

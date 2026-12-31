@@ -1,0 +1,18 @@
+{
+  "structures": [
+    {
+      "structure": "tiansuluo:burrow",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 59301870,
+    "spacing": 22,
+    "separation": 10,
+    "exclusion_zone": {
+      "other_set": "minecraft:villages",
+      "chunk_count": 12
+    }
+  }
+}

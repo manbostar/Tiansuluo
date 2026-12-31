@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "tiansuluo:cotton_daub",
+    "tiansuluo:den_bricks",
+    "tiansuluo:den_brick_stairs",
+    "tiansuluo:den_brick_slab",
+    "tiansuluo:den_brick_wall",
+    "tiansuluo:shrimp_mash_block"
+  ]
+}

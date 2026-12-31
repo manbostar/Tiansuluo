@@ -1,0 +1,28 @@
+{
+  "name": "Under the trees",
+  "category": "tiansuluo:workshop",
+  "icon": "tiansuluo:egg_glow",
+  "sortnum": 14,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Under the trees",
+      "text": "Look for oaks, birches and three patches of crops by a little stream. A short path leads to stairs under the leaves, away from village sites."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Follow the lamps",
+      "text": "Side passages lead to a pantry and nursery. Check their barrels for shrimp mash and golden roe."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "One at a time",
+      "text": "In daylight one adult goes looking for ripe crops. Follow the produce in its mouth back to the den. Danger interrupts the trip."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "The collection barrel",
+      "text": "One crop is replanted and one item delivered to the barrel under the lamp. Darkness, a full barrel or disabled mob griefing stops dispatch. Breaking the barrel retires the crew."
+    }
+  ]
+}

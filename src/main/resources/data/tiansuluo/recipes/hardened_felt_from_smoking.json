@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smoking",
+  "category": "food",
+  "ingredient": {
+    "item": "tiansuluo:soaked_felt"
+  },
+  "result": "tiansuluo:hardened_felt",
+  "experience": 0.25,
+  "cookingtime": 100
+}

@@ -1,0 +1,38 @@
+{
+  "display": {
+    "icon": {
+      "item": "tiansuluo:soaked_felt"
+    },
+    "title": {
+      "translate": "advancements.tiansuluo.felt.title"
+    },
+    "description": {
+      "translate": "advancements.tiansuluo.felt.description"
+    },
+    "frame": "task",
+    "announce_to_chat": false
+  },
+  "parent": "tiansuluo:journey/root",
+  "criteria": {
+    "obtain": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "tiansuluo:soaked_felt"
+            ]
+          }
+        ],
+        "player": {
+          "type_specific": {
+            "type": "player",
+            "advancements": {
+              "tiansuluo:journey/root": true
+            }
+          }
+        }
+      }
+    }
+  }
+}

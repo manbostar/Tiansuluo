@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "tiansuluo:block/den_brick_slab"
+    },
+    "type=top": {
+      "model": "tiansuluo:block/den_brick_slab_top"
+    },
+    "type=double": {
+      "model": "tiansuluo:block/den_bricks"
+    }
+  }
+}

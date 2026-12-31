@@ -1,0 +1,20 @@
+{
+  "category": "building",
+  "result": {
+    "item": "tiansuluo:hatching_nest",
+    "count": 2
+  },
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "wfw",
+    "www"
+  ],
+  "key": {
+    "w": {
+      "item": "tiansuluo:nest_thatch"
+    },
+    "f": {
+      "item": "tiansuluo:tiansuluo_fluff"
+    }
+  }
+}

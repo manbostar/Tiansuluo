@@ -1,0 +1,128 @@
+{
+  "format_version": "1.12.0",
+  "minecraft:geometry": [
+    {
+      "description": {
+        "identifier": "geometry.tiansuluo",
+        "texture_width": 512,
+        "texture_height": 512,
+        "visible_bounds_width": 2,
+        "visible_bounds_height": 2,
+        "visible_bounds_offset": [
+          0,
+          0.5,
+          0
+        ]
+      },
+      "bones": [
+        {
+          "name": "root",
+          "pivot": [
+            -0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "name": "body",
+          "pivot": [
+            -0.0,
+            1.125,
+            0.0
+          ],
+          "parent": "root"
+        },
+        {
+          "name": "belly",
+          "pivot": [
+            -0.0,
+            2.75,
+            0.0
+          ],
+          "parent": "body"
+        },
+        {
+          "name": "neck",
+          "pivot": [
+            -0.0,
+            4.21875,
+            0.0
+          ],
+          "parent": "body"
+        },
+        {
+          "name": "head",
+          "pivot": [
+            -0.0,
+            4.33125,
+            0.0
+          ],
+          "parent": "neck"
+        },
+        {
+          "name": "hood",
+          "pivot": [
+            -0.0,
+            6.0,
+            0.0
+          ],
+          "parent": "head"
+        },
+        {
+          "name": "face",
+          "pivot": [
+            -0.0,
+            5.87462,
+            -1.91625
+          ],
+          "parent": "head"
+        },
+        {
+          "name": "fringe",
+          "pivot": [
+            -0.0,
+            7.300395,
+            -1.91625
+          ],
+          "parent": "head"
+        },
+        {
+          "name": "curl_left",
+          "pivot": [
+            -1.69494,
+            5.967895,
+            -1.9846875
+          ],
+          "parent": "head"
+        },
+        {
+          "name": "curl_right",
+          "pivot": [
+            1.69494,
+            5.967895,
+            -1.9846875
+          ],
+          "parent": "head"
+        },
+        {
+          "name": "foot_left",
+          "pivot": [
+            -1.125,
+            0.875,
+            -0.125
+          ],
+          "parent": "root"
+        },
+        {
+          "name": "foot_right",
+          "pivot": [
+            1.125,
+            0.875,
+            -0.125
+          ],
+          "parent": "root"
+        }
+      ]
+    }
+  ]
+}

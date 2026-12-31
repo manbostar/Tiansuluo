@@ -1,0 +1,24 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:goat_horn"
+    },
+    "title": {
+      "translate": "advancements.tiansuluo.gate_win.title"
+    },
+    "description": {
+      "translate": "advancements.tiansuluo.gate_win.description"
+    },
+    "frame": "challenge",
+    "announce_to_chat": true
+  },
+  "parent": "tiansuluo:journey/gate_fight",
+  "criteria": {
+    "action": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 50
+  }
+}

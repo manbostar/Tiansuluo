@@ -1,0 +1,38 @@
+{
+  "display": {
+    "icon": {
+      "item": "tiansuluo:work_card"
+    },
+    "title": {
+      "translate": "advancements.tiansuluo.card.title"
+    },
+    "description": {
+      "translate": "advancements.tiansuluo.card.description"
+    },
+    "frame": "task",
+    "announce_to_chat": false
+  },
+  "parent": "tiansuluo:journey/mash",
+  "criteria": {
+    "obtain": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "tiansuluo:work_card"
+            ]
+          }
+        ],
+        "player": {
+          "type_specific": {
+            "type": "player",
+            "advancements": {
+              "tiansuluo:journey/root": true
+            }
+          }
+        }
+      }
+    }
+  }
+}

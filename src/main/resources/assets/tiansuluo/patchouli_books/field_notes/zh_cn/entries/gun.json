@@ -1,0 +1,18 @@
+{
+  "name": "天素罗枪",
+  "category": "tiansuluo:workshop",
+  "icon": "tiansuluo:tiansuluo_gun",
+  "sortnum": 11,
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "text": "按住右键连发，射满十六发会烫哭，停火三秒。短点射能让它喘口气。",
+      "recipe": "tiansuluo:tiansuluo_gun"
+    },
+    {
+      "type": "patchouli:crafting",
+      "text": "一颗卵球加一份火药，做八发。命中会炸坏方块，离家远一点再试。",
+      "recipe": "tiansuluo:roe_ammo"
+    }
+  ]
+}

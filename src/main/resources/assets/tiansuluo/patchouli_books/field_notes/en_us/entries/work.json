@@ -1,0 +1,29 @@
+{
+  "name": "Work card",
+  "category": "tiansuluo:farm",
+  "icon": "tiansuluo:work_card",
+  "sortnum": 16,
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "title": "Work card",
+      "text": "Sneak-use two barrels within 16 blocks. Use the card on an adult. Sneak-use air to reset.",
+      "recipe": "tiansuluo:work_card"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "First shift",
+      "text": "Try two barrels eight blocks apart with 16 potatoes. Confirm one mash for five minutes. Each trip carries up to eight."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Orders",
+      "text": "Sneak-use an empty hand for orders. Recover cargo while stopped. A full destination sends leftovers back. Ending a contract forfeits time. Offline owners pause work."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Eligibility",
+      "text": "Use a free, healthy adult. Residents, babies and leaders do not sign up. Fear, shock, injury or overeating can pause work."
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "name": "天素罗陀螺",
+  "category": "tiansuluo:workshop",
+  "icon": "tiansuluo:whip",
+  "sortnum": 12,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "先去两只球脚",
+      "text": "找一只普通成年天素罗。用斧头右键两次，每次去掉一只球脚。小小和头领都不行。$(br2)先喂胖再加工，陀螺惯性更大。想拿核心和制鞭材料，去看$(l:leader)头领的纪念品$()。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "浸润、拍实、装芯",
+      "text": "用牛奶桶右键，收回空桶。腾出主手，左键拍打三次，每次等进度变化再拍。$(br2)听到叮声，拿陀螺制造核心右键。肚皮横着鼓起来，底下只留一个居中的橙色转头。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tiansuluo:whip",
+      "text": "右键抽打前方四格内的陀螺，第二鞭能提速。直接瞄着陀螺点左键也行。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tiansuluo:top_pouch",
+      "text": "一囊一只，转着也能收。对着平地右键放出，保留名字和体重，重新起转。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "打直线还是借墙",
+      "text": "抬头朝你想打的方向看。起鞭时，前方十度内、十二格内看得见的敌怪会让方向最多偏五度。$(br2)出手后不会拐弯追人。想借墙反弹，潜行挥鞭就能自己控方向。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "回弹也会撞人",
+      "text": "一格高差能跃上，没弹簧时两格墙会反弹。高速原地转也能伤人，小心回弹。肥胖二级起撞得更重。$(br2)看向空处，长按鞭子约半秒，召回六十四格内最近的自家陀螺。沿途仍有伤害，遇墙会中断。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tiansuluo:iron_ring",
+      "text": "等陀螺停稳，空手右键打开改装。背包里有钢刃即可安装。高速时四片刀刃展开。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tiansuluo:diamond_ring",
+      "text": "钻石旋刃对穿甲目标更强。换装和拆下会退回旧刀片。陀螺囊保留已装刀片。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tiansuluo:heavy_ring",
+      "text": "独立配重。滑得更远，撞人更痛，击退更强。可以同时装上任意一种刀片和弹簧。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tiansuluo:spring_base",
+      "text": "独立底座。旋转时能跃上两格高的平台。三格墙和低顶仍能挡住它。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tiansuluo:flame_ring",
+      "text": "与钢刃、钻石旋刃三选一。命中点火。高速或连续命中会积热。冒烟时停火三秒，泡水降温。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "鞭子怎么附魔",
+      "text": "用附魔台给陀螺鞭附魔，也能用铁砧装附魔书。七种专属附魔可以共存，另支持耐久和经验修补。$(br2)效果取决于抽出这鞭时手里的鞭子。换到空手，飞出去的陀螺照样保留这一鞭的效果。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "起转与续转",
+      "text": "猛抽 I–V，每级多加十四点转速，上限二百。$(br2)续旋 I–III，每级减慢百分之十五的转速消耗。$(br2)牵引 I–III，逐级增强出鞭时的瞄准修正。潜行关闭辅助。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "借墙与回旋",
+      "text": "回旋 I–III，撞击后向挥鞭者偏转，不能绕开墙。$(br2)弹射 I–III，碰墙后保留更多速度。$(br2)驯服 I，挥鞭者只受两成回弹伤害，烈焰刀片也不会点燃挥鞭者。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "一鞭多转",
+      "text": "横扫 I–III，每级多抽一只。把自家的陀螺并排放在面前，瞄准中间那只。副目标要在主目标三格内，且在挥鞭者四格内，无遮挡。$(br2)多只陀螺仍只算一鞭的耐久。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "晕头转向",
+      "text": "连续高速旋转两秒，眼睛开始打转。停下后小心它晃晃悠悠，吐两团棉花！$(br2)棉花只是特效，不能拾取。晕着也能挥鞭、装拆或收回。"
+    }
+  ]
+}

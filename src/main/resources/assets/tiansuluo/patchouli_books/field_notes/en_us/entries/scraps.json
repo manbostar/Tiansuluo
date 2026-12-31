@@ -1,0 +1,30 @@
+{
+  "name": "Bits and Shells",
+  "category": "tiansuluo:collection",
+  "icon": "tiansuluo:doll_fragment",
+  "sortnum": 7,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "text": "Collect fragment items. Place one for a random shape such as a foot or curl. Pick it up and place it again to reroll.",
+      "item": "tiansuluo:doll_fragment",
+      "title": "Six Shapes"
+    },
+    {
+      "type": "patchouli:crafting",
+      "text": "Tap the statue for sound. Sneak and use it with both hands empty to collect it.",
+      "recipe": "tiansuluo:doll_statue"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "text": "Sneak and use an empty hand to collect a shell. Use an axe while sneaking for one hide instead. Placed shells also work.",
+      "item": "tiansuluo:torn_shell",
+      "title": "Shell or Hide"
+    },
+    {
+      "type": "patchouli:crafting",
+      "text": "Two hides make leather. For live adults, take $(l:wool)shears$() instead.",
+      "recipe": "tiansuluo:hide_leather"
+    }
+  ]
+}

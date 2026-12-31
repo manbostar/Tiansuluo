@@ -1,0 +1,30 @@
+{
+  "name": "Two Heads",
+  "category": "tiansuluo:collection",
+  "icon": "tiansuluo:doll_head",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "text": "Look for the small hood and round eyes. After a finishing hit of 7 damage or an explosion, watch where the head rolls.",
+      "item": "tiansuluo:doll_head",
+      "title": "Small Head"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "text": "A leader bursts into cotton. Its larger head fills the icon, with a stern brow. Leave space on the shelf. Break it to get the same size back.",
+      "item": "tiansuluo:doll_head{BlockStateTag:{leader:\"true\"}}",
+      "title": "Big Head"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Sneak up with an empty hand. Wait half a second and use it.$(br2)If it is crawling, wait for the shine to leave its eyes around second 12. A crawling head left alone disappears around second 15.",
+      "title": "Pick It Up"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Hatchling heads and charred husks cannot be collected. Most loose remains last 30 seconds or until unloaded. Crowding can prevent new remains.$(br2)Display heads stay put. $(l:roll)Kick$() loose ones first.",
+      "title": "What Can I Keep?"
+    }
+  ]
+}

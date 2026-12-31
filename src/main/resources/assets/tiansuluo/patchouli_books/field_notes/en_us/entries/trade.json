@@ -1,0 +1,18 @@
+{
+  "name": "Village Trade",
+  "category": "tiansuluo:farm",
+  "icon": "minecraft:emerald",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "A novice butcher may buy 12 golden eggs for 1 emerald. Apprentices can offer a deal for 8 fragments.$(br2)Each villager rolls its own offers.",
+      "title": "Butchers"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Look for trades of 16 tufts at novice or 4 hardened felt at apprentice for 1 emerald. Discounts and demand affect prices.$(br2)See $(l:wool)Shearing$() and $(l:felt)Making Felt$().",
+      "title": "Leatherworkers"
+    }
+  ]
+}

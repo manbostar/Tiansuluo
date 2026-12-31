@@ -1,0 +1,16 @@
+{
+  "category": "building",
+  "result": {
+    "item": "tiansuluo:nest_mat",
+    "count": 3
+  },
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ww"
+  ],
+  "key": {
+    "w": {
+      "item": "tiansuluo:nest_thatch"
+    }
+  }
+}

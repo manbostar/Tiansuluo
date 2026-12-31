@@ -1,0 +1,763 @@
+{
+  "voice.hatch": {
+    "subtitle": "subtitles.tiansuluo.voice.hatch",
+    "sounds": [
+      "tiansuluo:voice/hatch1",
+      "tiansuluo:voice/hatch2"
+    ]
+  },
+  "voice.idle": {
+    "subtitle": "subtitles.tiansuluo.voice.idle",
+    "sounds": [
+      "tiansuluo:voice/idle1",
+      "tiansuluo:voice/idle2"
+    ]
+  },
+  "voice.watch": {
+    "subtitle": "subtitles.tiansuluo.voice.watch",
+    "sounds": [
+      "tiansuluo:voice/watch1",
+      "tiansuluo:voice/watch2"
+    ]
+  },
+  "voice.hurt": {
+    "subtitle": "subtitles.tiansuluo.voice.hurt",
+    "sounds": [
+      "tiansuluo:voice/hurt1",
+      "tiansuluo:voice/hurt2",
+      "tiansuluo:voice/hurt3"
+    ]
+  },
+  "voice.alarm": {
+    "subtitle": "subtitles.tiansuluo.voice.alarm",
+    "sounds": [
+      "tiansuluo:voice/alarm1",
+      "tiansuluo:voice/alarm2"
+    ]
+  },
+  "voice.leak": {
+    "subtitle": "subtitles.tiansuluo.voice.leak",
+    "sounds": [
+      "tiansuluo:voice/leak1",
+      "tiansuluo:voice/leak2"
+    ]
+  },
+  "voice.fire": {
+    "subtitle": "subtitles.tiansuluo.voice.fire",
+    "sounds": [
+      "tiansuluo:voice/fire1",
+      "tiansuluo:voice/fire2",
+      "tiansuluo:voice/fire3"
+    ]
+  },
+  "voice.relief": {
+    "subtitle": "subtitles.tiansuluo.voice.relief",
+    "sounds": [
+      "tiansuluo:voice/relief1",
+      "tiansuluo:voice/relief2"
+    ]
+  },
+  "voice.bow": {
+    "subtitle": "subtitles.tiansuluo.voice.bow",
+    "sounds": [
+      "tiansuluo:voice/bow1",
+      "tiansuluo:voice/bow2"
+    ]
+  },
+  "voice.plead": {
+    "subtitle": "subtitles.tiansuluo.voice.plead",
+    "sounds": [
+      "tiansuluo:voice/plead1",
+      "tiansuluo:voice/plead2"
+    ]
+  },
+  "voice.cry": {
+    "subtitle": "subtitles.tiansuluo.voice.cry",
+    "sounds": [
+      "tiansuluo:voice/cry1",
+      "tiansuluo:voice/cry2"
+    ]
+  },
+  "voice.squeeze": {
+    "subtitle": "subtitles.tiansuluo.voice.squeeze",
+    "sounds": [
+      "tiansuluo:voice/squeeze1",
+      "tiansuluo:voice/squeeze2"
+    ]
+  },
+  "voice.overheat": {
+    "subtitle": "subtitles.tiansuluo.voice.overheat",
+    "sounds": [
+      "tiansuluo:voice/overheat1",
+      "tiansuluo:voice/overheat2"
+    ]
+  },
+  "item.gun.squeeze": {
+    "subtitle": "subtitles.tiansuluo.item.gun.squeeze",
+    "sounds": [
+      "tiansuluo:item/squeeze"
+    ]
+  },
+  "voice.press": {
+    "subtitle": "subtitles.tiansuluo.voice.press",
+    "sounds": [
+      "tiansuluo:voice/press"
+    ]
+  },
+  "block.doll.tap": {
+    "subtitle": "subtitles.tiansuluo.block.doll.tap",
+    "sounds": [
+      "tiansuluo:item/squeeze"
+    ]
+  },
+  "voice.steal": {
+    "subtitle": "subtitles.tiansuluo.voice.steal",
+    "sounds": [
+      "tiansuluo:voice/steal1"
+    ]
+  },
+  "voice.caught": {
+    "subtitle": "subtitles.tiansuluo.voice.caught",
+    "sounds": [
+      "tiansuluo:voice/caught1"
+    ]
+  },
+  "voice.stuffed": {
+    "subtitle": "subtitles.tiansuluo.voice.stuffed",
+    "sounds": [
+      "tiansuluo:voice/stuffed1"
+    ]
+  },
+  "voice.shear": {
+    "subtitle": "subtitles.tiansuluo.voice.shear",
+    "sounds": [
+      "tiansuluo:voice/shear1"
+    ]
+  },
+  "voice.rally": {
+    "subtitle": "subtitles.tiansuluo.voice.rally",
+    "sounds": [
+      "tiansuluo:voice/rally1"
+    ]
+  },
+  "voice.orphan": {
+    "subtitle": "subtitles.tiansuluo.voice.orphan",
+    "sounds": [
+      "tiansuluo:voice/orphan1"
+    ]
+  },
+  "voice.shape": {
+    "subtitle": "subtitles.tiansuluo.voice.shape",
+    "sounds": [
+      "tiansuluo:voice/shape1"
+    ]
+  },
+  "voice.spin": {
+    "subtitle": "subtitles.tiansuluo.voice.spin",
+    "sounds": [
+      "tiansuluo:voice/spin1"
+    ]
+  },
+  "voice.whip": {
+    "subtitle": "subtitles.tiansuluo.voice.whip",
+    "sounds": [
+      "tiansuluo:voice/whip1"
+    ]
+  },
+  "voice.death": {
+    "subtitle": "subtitles.tiansuluo.voice.death",
+    "sounds": [
+      "tiansuluo:voice/death1",
+      "tiansuluo:voice/death2",
+      "tiansuluo:voice/death3"
+    ]
+  },
+  "voice.kind": {
+    "subtitle": "subtitles.tiansuluo.voice.kind",
+    "sounds": [
+      "tiansuluo:dec31/090"
+    ]
+  },
+  "voice.wary": {
+    "subtitle": "subtitles.tiansuluo.voice.wary",
+    "sounds": [
+      "tiansuluo:dec31/093"
+    ]
+  },
+  "voice.big_kind": {
+    "subtitle": "subtitles.tiansuluo.voice.big_kind",
+    "sounds": [
+      "tiansuluo:dec31/096"
+    ]
+  },
+  "voice.big_wary": {
+    "subtitle": "subtitles.tiansuluo.voice.big_wary",
+    "sounds": [
+      "tiansuluo:dec31/099"
+    ]
+  },
+  "voice.hire": {
+    "subtitle": "subtitles.tiansuluo.voice.hire",
+    "sounds": [
+      "tiansuluo:dec31/102"
+    ]
+  },
+  "voice.pair": {
+    "subtitle": "subtitles.tiansuluo.voice.pair",
+    "sounds": [
+      "tiansuluo:dec31/105"
+    ]
+  },
+  "voice.delivery": {
+    "subtitle": "subtitles.tiansuluo.voice.delivery",
+    "sounds": [
+      "tiansuluo:dec31/108"
+    ]
+  },
+  "voice.brace": {
+    "subtitle": "subtitles.tiansuluo.voice.brace",
+    "sounds": [
+      "tiansuluo:dec31/111"
+    ]
+  },
+  "voice.fault": {
+    "subtitle": "subtitles.tiansuluo.voice.fault",
+    "sounds": [
+      "tiansuluo:dec31/114"
+    ]
+  },
+  "voice.line_141": {
+    "subtitle": "subtitles.tiansuluo.voice.line_141",
+    "sounds": [
+      "tiansuluo:dec31/141"
+    ]
+  },
+  "voice.line_142": {
+    "subtitle": "subtitles.tiansuluo.voice.line_142",
+    "sounds": [
+      "tiansuluo:dec31/142"
+    ]
+  },
+  "voice.line_143": {
+    "subtitle": "subtitles.tiansuluo.voice.line_143",
+    "sounds": [
+      "tiansuluo:dec31/143"
+    ]
+  },
+  "voice.line_144": {
+    "subtitle": "subtitles.tiansuluo.voice.line_144",
+    "sounds": [
+      "tiansuluo:dec31/144"
+    ]
+  },
+  "voice.line_145": {
+    "subtitle": "subtitles.tiansuluo.voice.line_145",
+    "sounds": [
+      "tiansuluo:dec31/145"
+    ]
+  },
+  "voice.line_146": {
+    "subtitle": "subtitles.tiansuluo.voice.line_146",
+    "sounds": [
+      "tiansuluo:dec31/146"
+    ]
+  },
+  "voice.line_147": {
+    "subtitle": "subtitles.tiansuluo.voice.line_147",
+    "sounds": [
+      "tiansuluo:dec31/147"
+    ]
+  },
+  "voice.line_148": {
+    "subtitle": "subtitles.tiansuluo.voice.line_148",
+    "sounds": [
+      "tiansuluo:dec31/148"
+    ]
+  },
+  "voice.line_149": {
+    "subtitle": "subtitles.tiansuluo.voice.line_149",
+    "sounds": [
+      "tiansuluo:dec31/149"
+    ]
+  },
+  "voice.line_150": {
+    "subtitle": "subtitles.tiansuluo.voice.line_150",
+    "sounds": [
+      "tiansuluo:dec31/150"
+    ]
+  },
+  "voice.line_151": {
+    "subtitle": "subtitles.tiansuluo.voice.line_151",
+    "sounds": [
+      "tiansuluo:dec31/151"
+    ]
+  },
+  "voice.line_152": {
+    "subtitle": "subtitles.tiansuluo.voice.line_152",
+    "sounds": [
+      "tiansuluo:dec31/152"
+    ]
+  },
+  "voice.line_153": {
+    "subtitle": "subtitles.tiansuluo.voice.line_153",
+    "sounds": [
+      "tiansuluo:dec31/153"
+    ]
+  },
+  "voice.line_154": {
+    "subtitle": "subtitles.tiansuluo.voice.line_154",
+    "sounds": [
+      "tiansuluo:dec31/154"
+    ]
+  },
+  "voice.line_155": {
+    "subtitle": "subtitles.tiansuluo.voice.line_155",
+    "sounds": [
+      "tiansuluo:dec31/155"
+    ]
+  },
+  "voice.line_156": {
+    "subtitle": "subtitles.tiansuluo.voice.line_156",
+    "sounds": [
+      "tiansuluo:dec31/156"
+    ]
+  },
+  "voice.line_157": {
+    "subtitle": "subtitles.tiansuluo.voice.line_157",
+    "sounds": [
+      "tiansuluo:dec31/157"
+    ]
+  },
+  "voice.line_158": {
+    "subtitle": "subtitles.tiansuluo.voice.line_158",
+    "sounds": [
+      "tiansuluo:dec31/158"
+    ]
+  },
+  "voice.line_159": {
+    "subtitle": "subtitles.tiansuluo.voice.line_159",
+    "sounds": [
+      "tiansuluo:dec31/159"
+    ]
+  },
+  "voice.line_160": {
+    "subtitle": "subtitles.tiansuluo.voice.line_160",
+    "sounds": [
+      "tiansuluo:dec31/160"
+    ]
+  },
+  "voice.line_161": {
+    "subtitle": "subtitles.tiansuluo.voice.line_161",
+    "sounds": [
+      "tiansuluo:dec31/161"
+    ]
+  },
+  "voice.line_162": {
+    "subtitle": "subtitles.tiansuluo.voice.line_162",
+    "sounds": [
+      "tiansuluo:dec31/162"
+    ]
+  },
+  "voice.line_163": {
+    "subtitle": "subtitles.tiansuluo.voice.line_163",
+    "sounds": [
+      "tiansuluo:dec31/163"
+    ]
+  },
+  "voice.line_164": {
+    "subtitle": "subtitles.tiansuluo.voice.line_164",
+    "sounds": [
+      "tiansuluo:dec31/164"
+    ]
+  },
+  "voice.line_165": {
+    "subtitle": "subtitles.tiansuluo.voice.line_165",
+    "sounds": [
+      "tiansuluo:dec31/165"
+    ]
+  },
+  "voice.line_166": {
+    "subtitle": "subtitles.tiansuluo.voice.line_166",
+    "sounds": [
+      "tiansuluo:dec31/166"
+    ]
+  },
+  "voice.line_167": {
+    "subtitle": "subtitles.tiansuluo.voice.line_167",
+    "sounds": [
+      "tiansuluo:dec31/167"
+    ]
+  },
+  "voice.line_168": {
+    "subtitle": "subtitles.tiansuluo.voice.line_168",
+    "sounds": [
+      "tiansuluo:dec31/168"
+    ]
+  },
+  "voice.line_169": {
+    "subtitle": "subtitles.tiansuluo.voice.line_169",
+    "sounds": [
+      "tiansuluo:dec31/169"
+    ]
+  },
+  "voice.line_170": {
+    "subtitle": "subtitles.tiansuluo.voice.line_170",
+    "sounds": [
+      "tiansuluo:dec31/170"
+    ]
+  },
+  "voice.line_171": {
+    "subtitle": "subtitles.tiansuluo.voice.line_171",
+    "sounds": [
+      "tiansuluo:dec31/171"
+    ]
+  },
+  "voice.line_172": {
+    "subtitle": "subtitles.tiansuluo.voice.line_172",
+    "sounds": [
+      "tiansuluo:dec31/172"
+    ]
+  },
+  "voice.line_173": {
+    "subtitle": "subtitles.tiansuluo.voice.line_173",
+    "sounds": [
+      "tiansuluo:dec31/173"
+    ]
+  },
+  "voice.line_174": {
+    "subtitle": "subtitles.tiansuluo.voice.line_174",
+    "sounds": [
+      "tiansuluo:dec31/174"
+    ]
+  },
+  "voice.line_175": {
+    "subtitle": "subtitles.tiansuluo.voice.line_175",
+    "sounds": [
+      "tiansuluo:dec31/175"
+    ]
+  },
+  "voice.line_176": {
+    "subtitle": "subtitles.tiansuluo.voice.line_176",
+    "sounds": [
+      "tiansuluo:dec31/176"
+    ]
+  },
+  "voice.line_177": {
+    "subtitle": "subtitles.tiansuluo.voice.line_177",
+    "sounds": [
+      "tiansuluo:dec31/177"
+    ]
+  },
+  "voice.line_178": {
+    "subtitle": "subtitles.tiansuluo.voice.line_178",
+    "sounds": [
+      "tiansuluo:dec31/178"
+    ]
+  },
+  "voice.line_179": {
+    "subtitle": "subtitles.tiansuluo.voice.line_179",
+    "sounds": [
+      "tiansuluo:dec31/179"
+    ]
+  },
+  "voice.line_180": {
+    "subtitle": "subtitles.tiansuluo.voice.line_180",
+    "sounds": [
+      "tiansuluo:dec31/180"
+    ]
+  },
+  "voice.line_181": {
+    "subtitle": "subtitles.tiansuluo.voice.line_181",
+    "sounds": [
+      "tiansuluo:dec31/181"
+    ]
+  },
+  "voice.line_182": {
+    "subtitle": "subtitles.tiansuluo.voice.line_182",
+    "sounds": [
+      "tiansuluo:dec31/182"
+    ]
+  },
+  "voice.line_cold_01": {
+    "subtitle": "subtitles.tiansuluo.voice.line_cold_01",
+    "sounds": [
+      "tiansuluo:dec31/cold_01"
+    ]
+  },
+  "voice.line_cold_02": {
+    "subtitle": "subtitles.tiansuluo.voice.line_cold_02",
+    "sounds": [
+      "tiansuluo:dec31/cold_02"
+    ]
+  },
+  "voice.line_hot_01": {
+    "subtitle": "subtitles.tiansuluo.voice.line_hot_01",
+    "sounds": [
+      "tiansuluo:dec31/hot_01"
+    ]
+  },
+  "voice.line_hot_02": {
+    "subtitle": "subtitles.tiansuluo.voice.line_hot_02",
+    "sounds": [
+      "tiansuluo:dec31/hot_02"
+    ]
+  },
+  "voice.line_egg_01": {
+    "subtitle": "subtitles.tiansuluo.voice.line_egg_01",
+    "sounds": [
+      "tiansuluo:dec31/egg_01"
+    ]
+  },
+  "voice.line_egg_02": {
+    "subtitle": "subtitles.tiansuluo.voice.line_egg_02",
+    "sounds": [
+      "tiansuluo:dec31/egg_02"
+    ]
+  },
+  "voice.line_roast_01": {
+    "subtitle": "subtitles.tiansuluo.voice.line_roast_01",
+    "sounds": [
+      "tiansuluo:dec31/roast_01"
+    ]
+  },
+  "voice.line_roast_02": {
+    "subtitle": "subtitles.tiansuluo.voice.line_roast_02",
+    "sounds": [
+      "tiansuluo:dec31/roast_02"
+    ]
+  },
+  "voice.line_oil_01": {
+    "subtitle": "subtitles.tiansuluo.voice.line_oil_01",
+    "sounds": [
+      "tiansuluo:dec31/oil_01"
+    ]
+  },
+  "voice.line_oil_02": {
+    "subtitle": "subtitles.tiansuluo.voice.line_oil_02",
+    "sounds": [
+      "tiansuluo:dec31/oil_02"
+    ]
+  },
+  "voice.line_183": {
+    "subtitle": "subtitles.tiansuluo.voice.line_183",
+    "sounds": [
+      "tiansuluo:dec31/183"
+    ]
+  },
+  "voice.line_184": {
+    "subtitle": "subtitles.tiansuluo.voice.line_184",
+    "sounds": [
+      "tiansuluo:dec31/184"
+    ]
+  },
+  "voice.line_185": {
+    "subtitle": "subtitles.tiansuluo.voice.line_185",
+    "sounds": [
+      "tiansuluo:dec31/185"
+    ]
+  },
+  "voice.line_186": {
+    "subtitle": "subtitles.tiansuluo.voice.line_186",
+    "sounds": [
+      "tiansuluo:dec31/186"
+    ]
+  },
+  "voice.line_187": {
+    "subtitle": "subtitles.tiansuluo.voice.line_187",
+    "sounds": [
+      "tiansuluo:dec31/187"
+    ]
+  },
+  "voice.line_188": {
+    "subtitle": "subtitles.tiansuluo.voice.line_188",
+    "sounds": [
+      "tiansuluo:dec31/188"
+    ]
+  },
+  "voice.line_189": {
+    "subtitle": "subtitles.tiansuluo.voice.line_189",
+    "sounds": [
+      "tiansuluo:dec31/189"
+    ]
+  },
+  "voice.line_190": {
+    "subtitle": "subtitles.tiansuluo.voice.line_190",
+    "sounds": [
+      "tiansuluo:dec31/190"
+    ]
+  },
+  "voice.line_191": {
+    "subtitle": "subtitles.tiansuluo.voice.line_191",
+    "sounds": [
+      "tiansuluo:dec31/191"
+    ]
+  },
+  "voice.line_192": {
+    "subtitle": "subtitles.tiansuluo.voice.line_192",
+    "sounds": [
+      "tiansuluo:dec31/192"
+    ]
+  },
+  "voice.line_193": {
+    "subtitle": "subtitles.tiansuluo.voice.line_193",
+    "sounds": [
+      "tiansuluo:dec31/193"
+    ]
+  },
+  "voice.line_194": {
+    "subtitle": "subtitles.tiansuluo.voice.line_194",
+    "sounds": [
+      "tiansuluo:dec31/194"
+    ]
+  },
+  "voice.line_195": {
+    "subtitle": "subtitles.tiansuluo.voice.line_195",
+    "sounds": [
+      "tiansuluo:dec31/195"
+    ]
+  },
+  "voice.line_196": {
+    "subtitle": "subtitles.tiansuluo.voice.line_196",
+    "sounds": [
+      "tiansuluo:dec31/196"
+    ]
+  },
+  "voice.line_197": {
+    "subtitle": "subtitles.tiansuluo.voice.line_197",
+    "sounds": [
+      "tiansuluo:dec31/197"
+    ]
+  },
+  "voice.line_198": {
+    "subtitle": "subtitles.tiansuluo.voice.line_198",
+    "sounds": [
+      "tiansuluo:dec31/198"
+    ]
+  },
+  "voice.line_199": {
+    "subtitle": "subtitles.tiansuluo.voice.line_199",
+    "sounds": [
+      "tiansuluo:dec31/199"
+    ]
+  },
+  "voice.line_200": {
+    "subtitle": "subtitles.tiansuluo.voice.line_200",
+    "sounds": [
+      "tiansuluo:dec31/200"
+    ]
+  },
+  "voice.line_202": {
+    "subtitle": "subtitles.tiansuluo.voice.line_202",
+    "sounds": [
+      "tiansuluo:dec31/202"
+    ]
+  },
+  "voice.line_203": {
+    "subtitle": "subtitles.tiansuluo.voice.line_203",
+    "sounds": [
+      "tiansuluo:dec31/203"
+    ]
+  },
+  "voice.line_204": {
+    "subtitle": "subtitles.tiansuluo.voice.line_204",
+    "sounds": [
+      "tiansuluo:dec31/204"
+    ]
+  },
+  "voice.line_205": {
+    "subtitle": "subtitles.tiansuluo.voice.line_205",
+    "sounds": [
+      "tiansuluo:dec31/205"
+    ]
+  },
+  "voice.line_206": {
+    "subtitle": "subtitles.tiansuluo.voice.line_206",
+    "sounds": [
+      "tiansuluo:dec31/206"
+    ]
+  },
+  "voice.line_207": {
+    "subtitle": "subtitles.tiansuluo.voice.line_207",
+    "sounds": [
+      "tiansuluo:dec31/207"
+    ]
+  },
+  "voice.line_208": {
+    "subtitle": "subtitles.tiansuluo.voice.line_208",
+    "sounds": [
+      "tiansuluo:dec31/208"
+    ]
+  },
+  "voice.line_209": {
+    "subtitle": "subtitles.tiansuluo.voice.line_209",
+    "sounds": [
+      "tiansuluo:dec31/209"
+    ]
+  },
+  "voice.line_210": {
+    "subtitle": "subtitles.tiansuluo.voice.line_210",
+    "sounds": [
+      "tiansuluo:dec31/210"
+    ]
+  },
+  "voice.line_211": {
+    "subtitle": "subtitles.tiansuluo.voice.line_211",
+    "sounds": [
+      "tiansuluo:dec31/211"
+    ]
+  },
+  "voice.line_212": {
+    "subtitle": "subtitles.tiansuluo.voice.line_212",
+    "sounds": [
+      "tiansuluo:dec31/212"
+    ]
+  },
+  "voice.line_213": {
+    "subtitle": "subtitles.tiansuluo.voice.line_213",
+    "sounds": [
+      "tiansuluo:dec31/213"
+    ]
+  },
+  "voice.line_214": {
+    "subtitle": "subtitles.tiansuluo.voice.line_214",
+    "sounds": [
+      "tiansuluo:dec31/214"
+    ]
+  },
+  "voice.line_215": {
+    "subtitle": "subtitles.tiansuluo.voice.line_215",
+    "sounds": [
+      "tiansuluo:dec31/215"
+    ]
+  },
+  "voice.line_216": {
+    "subtitle": "abbey.excuse0",
+    "sounds": [
+      "tiansuluo:dec31/216"
+    ]
+  },
+  "voice.line_217": {
+    "subtitle": "abbey.excuse1",
+    "sounds": [
+      "tiansuluo:dec31/217"
+    ]
+  },
+  "voice.line_218": {
+    "subtitle": "abbey.excuse2",
+    "sounds": [
+      "tiansuluo:dec31/218"
+    ]
+  },
+  "voice.line_219": {
+    "subtitle": "abbey.excuse3",
+    "sounds": [
+      "tiansuluo:dec31/219"
+    ]
+  },
+  "voice.line_220": {
+    "subtitle": "abbey.excuse4",
+    "sounds": [
+      "tiansuluo:dec31/220"
+    ]
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "name": "Spinning Tops",
+  "category": "tiansuluo:workshop",
+  "icon": "tiansuluo:whip",
+  "sortnum": 12,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "One Foot at a Time",
+      "text": "Use an axe twice on a regular adult to remove one foot at a time. Fatten it first for a heavier top.$(br2)See $(l:leader)Leader Spoils$() for the core and whip leather."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Milk, Felt, Core",
+      "text": "Use a milk bucket. Put away the empty bucket and punch three times with a bare hand. Wait for the counter after each strike.$(br2)When it chimes, use a core to finish the top."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tiansuluo:whip",
+      "text": "Use on a top up to four blocks ahead. Strike again for speed. A direct left click works too."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tiansuluo:top_pouch",
+      "text": "One per pouch. Collect even in motion. Use on level ground to release it at rest with its weight and name intact."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Bank Shots",
+      "text": "Look toward your target. A visible enemy within twelve blocks and ten degrees can nudge the initial shot by up to five degrees.$(br2)There is no steering after launch. Sneak to line up a bank shot by hand."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Mind the Rebound",
+      "text": "Climb one block and bounce off two without a spring. Even spinning in place can hurt. Weight two hits harder.$(br2)Aim away and hold use with the whip to recall your nearest top within 64 blocks. It hits on return. Walls stop recall."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tiansuluo:iron_ring",
+      "text": "Use an empty hand on a stopped top. Fit a ring from inventory. Four blades extend at speed."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tiansuluo:diamond_ring",
+      "text": "Extra damage against armor. Swapping returns the old ring. The pouch keeps the fitted ring."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tiansuluo:heavy_ring",
+      "text": "A separate weight adds inertia, impact and knockback. Use with any blade and a spring."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tiansuluo:spring_base",
+      "text": "An independent base climbs two blocks while spinning. A three-block wall or low roof stops it."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tiansuluo:flame_ring",
+      "text": "Choose one blade. Speed and hits add heat. Smoke means three seconds without ignition. Water cools it."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Enchant the Whip",
+      "text": "Enchant a whip at a table or apply books on an anvil. The seven whip enchantments work together and support Unbreaking and Mending. Switching items after a strike keeps its effects."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Speed and Aim",
+      "text": "Power Lash I–V adds 14 spin per level up to 200. Enduring Spin I–III slows decay by 15% per level. Guidance I–III improves launch aim. Sneak to aim manually."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Bank Shots",
+      "text": "Boomerang I–III bends the top back after impact. Ricochet I–III keeps more speed on wall bounces. Taming I reduces damage to the striker by 80% and prevents self-ignition."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Sweeping Lash",
+      "text": "Sweeping Lash I–III strikes one extra top per level. Line yours up in front. Extras must be visible, within three blocks of the first top and four of you. Pay durability once."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Seeing Spirals",
+      "text": "Spin fast for two seconds for spiral eyes. On stopping it sways and spits two harmless cotton puffs. No drops, no penalties. Use the whip again whenever you like."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "display": {
+    "icon": {
+      "item": "tiansuluo:top_pouch"
+    },
+    "title": {
+      "translate": "advancements.tiansuluo.packed.title"
+    },
+    "description": {
+      "translate": "advancements.tiansuluo.packed.description"
+    },
+    "frame": "goal",
+    "announce_to_chat": false
+  },
+  "parent": "tiansuluo:journey/whip",
+  "criteria": {
+    "action": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 15
+  }
+}

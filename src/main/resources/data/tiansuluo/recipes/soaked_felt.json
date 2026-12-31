@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "tiansuluo:tiansuluo_fluff"
+    },
+    {
+      "item": "tiansuluo:tiansuluo_fluff"
+    },
+    {
+      "item": "tiansuluo:alkali_bucket"
+    },
+    {
+      "item": "minecraft:milk_bucket"
+    }
+  ],
+  "result": {
+    "item": "tiansuluo:soaked_felt",
+    "count": 1
+  }
+}

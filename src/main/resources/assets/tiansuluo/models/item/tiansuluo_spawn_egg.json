@@ -1,0 +1,62 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "tiansuluo:item/tiansuluo_spawn_egg"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "tiansuluo:egg_variant": 0.0625
+      },
+      "model": "tiansuluo:item/egg_tongue"
+    },
+    {
+      "predicate": {
+        "tiansuluo:egg_variant": 0.125
+      },
+      "model": "tiansuluo:item/egg_mouse"
+    },
+    {
+      "predicate": {
+        "tiansuluo:egg_variant": 0.1875
+      },
+      "model": "tiansuluo:item/egg_albino"
+    },
+    {
+      "predicate": {
+        "tiansuluo:egg_variant": 0.25
+      },
+      "model": "tiansuluo:item/egg_round"
+    },
+    {
+      "predicate": {
+        "tiansuluo:egg_variant": 0.3125
+      },
+      "model": "tiansuluo:item/egg_manyfoot"
+    },
+    {
+      "predicate": {
+        "tiansuluo:egg_variant": 0.375
+      },
+      "model": "tiansuluo:item/egg_giant"
+    },
+    {
+      "predicate": {
+        "tiansuluo:egg_variant": 0.4375
+      },
+      "model": "tiansuluo:item/egg_dwarf"
+    },
+    {
+      "predicate": {
+        "tiansuluo:egg_variant": 0.5
+      },
+      "model": "tiansuluo:item/egg_fleece"
+    },
+    {
+      "predicate": {
+        "tiansuluo:egg_variant": 0.5625
+      },
+      "model": "tiansuluo:item/egg_oily"
+    }
+  ]
+}

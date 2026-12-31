@@ -1,0 +1,18 @@
+{
+  "name": "踢出一记远球",
+  "category": "tiansuluo:collection",
+  "icon": "minecraft:leather_boots",
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "走过去碰一下，停下来的头就会往前滚。要是踩到还在蠕动的头，它会扁一下，挤出泪花，哭出声来。$(br2)想从旁边绕过去？按住潜行，就不会把它碰跑。",
+      "title": "脚下留神"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "对准脑袋空手左键，朝面前踢出。冲刺时出脚更重。碰墙会反弹，也能撞动另一颗头。$(br2)每次被踢，玩偶头都会再保留约半分钟。用武器敲会打散它。$(br2)想收起来，翻回$(l:heads)玩偶头图录$()。",
+      "title": "找一面墙试试"
+    }
+  ]
+}

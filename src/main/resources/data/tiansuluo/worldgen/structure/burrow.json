@@ -1,0 +1,7 @@
+{
+  "type": "tiansuluo:burrow",
+  "biomes": "#tiansuluo:has_structure/burrow",
+  "step": "surface_structures",
+  "spawn_overrides": {},
+  "terrain_adaptation": "none"
+}

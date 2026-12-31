@@ -1,0 +1,28 @@
+{
+  "name": "Reputation",
+  "category": "tiansuluo:farm",
+  "icon": "tiansuluo:work_card",
+  "sortnum": 15,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Reputation",
+      "text": "Start at 100. Below is kind, above is cruel. At 10000 or -9900 titles change again. Greetings change, paths stay open."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Changing your score",
+      "text": "Feeding -1. First task -2, pairing -5, removal -2. Damage +2. Kill a baby, adult or leader for +10, +15 or +20. Installing a brace adds 20. Killing blows count once."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Individual trust",
+      "text": "Feed an adult for +10 once per 30 seconds. First task grants +5 once per pair per 24000 ticks. Hits cost 12 and bracing costs 40."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Friendship",
+      "text": "Hire at 20, follow at 50. At 80 after a task, sneak-use a name tag to bond. Two partners per player. Guards defend against hostile mobs. Work still costs wages."
+    }
+  ]
+}

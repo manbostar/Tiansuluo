@@ -1,0 +1,7 @@
+{
+  "type": "tiansuluo:water_gate",
+  "biomes": "#tiansuluo:has_structure/water_gate",
+  "step": "surface_structures",
+  "spawn_overrides": {},
+  "terrain_adaptation": "none"
+}

@@ -1,0 +1,7 @@
+{
+  "type": "tiansuluo:river_fish",
+  "biomes": "#tiansuluo:has_structure/water_gate",
+  "step": "top_layer_modification",
+  "spawn_overrides": {},
+  "terrain_adaptation": "none"
+}

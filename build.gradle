@@ -1,0 +1,71 @@
+plugins {
+    id 'net.minecraftforge.gradle' version '[6.0,6.2)'
+}
+
+version = '0.43.6'
+group = 'dev.tiansuluo'
+base { archivesName = 'tiansuluo-1.20.1' }
+java.toolchain.languageVersion = JavaLanguageVersion.of(17)
+minecraft {
+    mappings channel: 'official', version: '1.20.1'
+    runs {
+        configureEach {
+            workingDirectory project.file('run')
+            property 'forge.logging.console.level', 'info'
+            property 'mixin.env.remapRefMap', 'true'
+            property 'mixin.env.refMapRemappingFile', file('build/createSrgToMcp/output.srg').absolutePath
+            mods {
+                tiansuluo { source sourceSets.main }
+            }
+        }
+        client {
+            if (project.hasProperty('preview')) {
+                workingDirectory project.file('build/preview')
+                args '--width', '1152', '--height', '648'
+                property 'tiansuluo.preview', project.property('preview').toString()
+            }
+        }
+        gameTestServer {
+            // A previous test world's structures and survivors can otherwise enter the flock radius.
+            workingDirectory project.file("build/gametest/${System.currentTimeMillis()}")
+            property 'forge.enabledGameTestNamespaces', 'tiansuluo'
+        }
+    }
+}
+if (project.hasProperty('gameTests')) {
+    sourceSets.main.java.srcDir 'src/gametest/java'
+    sourceSets.main.resources.srcDir 'src/gametest/resources'
+}
+if (project.hasProperty('preview')) {
+    sourceSets.main.java.srcDir 'src/preview/java'
+    if (project.property('preview')=='guide') {
+        if (!project.hasProperty('withGuide')) throw new GradleException('Use -Ppreview=guide together with -PwithGuide')
+        sourceSets.main.java.srcDir 'src/guide/java'
+    }
+}
+repositories {
+    if (file('build/local-maven/maven/modrinth').isDirectory()) {
+        maven { url = file('build/local-maven').toURI(); content { includeGroup 'maven.modrinth' } }
+    }
+    if (project.hasProperty('withGuide')) {
+        maven { url = file('build/local-maven').toURI(); content { includeGroup 'vazkii.patchouli' } }
+        maven { url = 'https://maven.blamejared.com'; content { includeGroup 'vazkii.patchouli' } }
+    }
+    maven {
+        url = 'https://api.modrinth.com/maven'
+        content { includeGroup 'maven.modrinth' }
+    }
+}
+dependencies {
+    // Optional development runtime. The published jar carries only our own book data.
+    if (project.hasProperty('withGuide')) implementation fg.deobf('vazkii.patchouli:Patchouli:1.20.1-85-FORGE')
+    minecraft 'net.minecraftforge:forge:1.20.1-47.4.20'
+    implementation fg.deobf('maven.modrinth:8BmcQJ2H:l8N3pwg6')
+}
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+tasks.named('jar', Jar) {
+    // Desktop sync can create "Name 2.class" copies with duplicate Java binary names.
+    exclude '**/* *.class', 'assets/**/* *', 'data/**/* *'
+    exclude '**/Preview*.class', '**/*GameTests*.class', 'data/tiansuluo/structures/empty.nbt', 'data/tiansuluo/structures/flock.nbt'
+    finalizedBy 'reobfJar'
+}

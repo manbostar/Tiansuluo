@@ -1,0 +1,24 @@
+{
+  "name": "The Floating Cotton Sect",
+  "icon": "minecraft:bell",
+  "category": "tiansuluo:river",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "A pilgrim offers mash under a yellow flag. The note under the bowl says: Read three times to join the Oh-Yay congregation."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "I. Water is for our little feet. Shrimp live in water. Therefore shrimp mash belongs to us. No bargaining!"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "II. The world was made for us. Humans and bad humans must serve. Good humans get first pick of spoons to feed us!"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "III. Making us work is wicked.$(br2)Margin note: Harvesting in grey ropes counts as an offering. The steward requests seconds."
+    }
+  ]
+}

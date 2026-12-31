@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "tiansuluo:nest_thatch",
+    "tiansuluo:nest_mat",
+    "tiansuluo:hatching_nest",
+    "tiansuluo:egg_glow"
+  ]
+}

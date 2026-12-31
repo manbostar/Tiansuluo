@@ -1,0 +1,68 @@
+{
+  "name": "天素罗的餐桌",
+  "category": "tiansuluo:farm",
+  "icon": "tiansuluo:serving_plate",
+  "sortnum": 13,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "两种餐桌",
+      "text": "默认开启完整表现。按 $(k:key.tiansuluo.style) 开启血腥规避，隐藏爆棉，用绒团和静态食材代替残骸与料理动画。再按一次恢复。$(br2)在按键绑定的「天素罗」分类改键。服务器可限制表现，切换不影响进度。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tiansuluo:griddle",
+      "text": "下方放岩浆块、点燃的营火或燃烧中的熔炉。右键放入四份，六秒煎熟，空手取出。断火暂停。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "铁板上的早餐",
+      "text": "金黄卵球可煎成欧耶荷包蛋，会消耗谱系卵。先用月白绒验卵，留好种。$(br2)用斧头对成年普通天素罗右键，每次取得一个生球脚。铁板煎成香煎球脚。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tiansuluo:serving_plate",
+      "text": "右键展示成品，空手拿走。把香煎棉芯卷放好，用琥珀油脂淋三次。每次等约一秒。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tiansuluo:stuffed_roll",
+      "text": "生卷上铁板煎六秒。琥珀油脂可剪多油成体获得。一淋、二淋的卷可收走换盘继续做。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "厨房流水线",
+      "text": "铁板上方漏斗投料，下方漏斗只取熟食。把煎卷送进瓷盘上方，侧面送琥珀油脂，底部只收三淋成品。$(br2)铁板底下装漏斗时，把岩浆块贴在铁板侧面供热。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tiansuluo:shrimp_cake",
+      "text": "喂成年天素罗可回复 2 点生命，信赖增加 15。玩家也能吃。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tiansuluo:honey_pie",
+      "text": "回复 2 点生命，信赖增加 20。一份派就能让新朋友达到雇佣门槛。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tiansuluo:fish_wrap",
+      "text": "回复 5 点生命，信赖增加 15。适合带伙伴远行。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "一起吃饭",
+      "text": "三种爱区料理与普通喂食共用 30 秒信赖冷却。有效赠礼使玩家爱虐值降低 2。支架个体只安抚抵触。吃饱、受惊或战斗时等一等。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tiansuluo:rotisserie",
+      "text": "下方放热源。右键把棉芯生卷架上去，十秒烤熟。断火停转，恢复供热后接着烤。空手取下，也可用漏斗上送下收。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "冰镇棉芯刺身",
+      "text": "冰、浮冰或蓝冰上放青边瓷盘，放棉芯生卷，手持剪刀右键切片。消耗一点剪刀耐久，空手取出后可以换盘。"
+    }
+  ]
+}

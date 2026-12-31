@@ -1,0 +1,77 @@
+{
+  "advancements": [
+    {
+      "conditions": [
+        {
+          "type": "forge:mod_loaded",
+          "modid": "patchouli"
+        }
+      ],
+      "advancement": {
+        "display": {
+          "icon": {
+            "item": "patchouli:guide_book",
+            "nbt": "{\"patchouli:book\":\"tiansuluo:field_notes\"}"
+          },
+          "title": {
+            "translate": "advancements.tiansuluo.root.title"
+          },
+          "description": {
+            "translate": "advancements.tiansuluo.root.description"
+          },
+          "frame": "task",
+          "announce_to_chat": false,
+          "background": "minecraft:textures/block/birch_planks.png"
+        },
+        "criteria": {
+          "obtain": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+              "items": [
+                {
+                  "nbt": "{\"patchouli:book\":\"tiansuluo:field_notes\"}",
+                  "items": [
+                    "patchouli:guide_book"
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "conditions": [],
+      "advancement": {
+        "display": {
+          "icon": {
+            "item": "tiansuluo:tiansuluo_fluff"
+          },
+          "title": {
+            "translate": "advancements.tiansuluo.fallback.title"
+          },
+          "description": {
+            "translate": "advancements.tiansuluo.fallback.description"
+          },
+          "frame": "task",
+          "announce_to_chat": false,
+          "background": "minecraft:textures/block/birch_planks.png"
+        },
+        "criteria": {
+          "obtain": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+              "items": [
+                {
+                  "items": [
+                    "tiansuluo:tiansuluo_fluff"
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  ]
+}

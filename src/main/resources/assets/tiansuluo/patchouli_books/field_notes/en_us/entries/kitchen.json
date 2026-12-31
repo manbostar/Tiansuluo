@@ -1,0 +1,68 @@
+{
+  "name": "The Plush Table",
+  "category": "tiansuluo:farm",
+  "icon": "tiansuluo:serving_plate",
+  "sortnum": 13,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Two Settings",
+      "text": "Full visuals are on by default. Press $(k:key.tiansuluo.style) to hide stuffing bursts and use tufts and static dishes. Press again to restore. Rebind under Tiansuluo. Servers can limit visuals. Progress is unchanged."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tiansuluo:griddle",
+      "text": "Heat with magma, a lit campfire or active furnace. Add up to four pieces. Allow six seconds. Remove with an empty hand. No heat pauses cooking."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Breakfast",
+      "text": "Frying a golden egg consumes its lineage. Inspect it with moon fleece first. Use an axe on an adult ordinary plush for one puff ball per foot. Fry it on the griddle."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tiansuluo:serving_plate",
+      "text": "Use to display a meal. Take it empty-handed. Glaze a plated seared roll three times with amber tallow, waiting one second between pours."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tiansuluo:stuffed_roll",
+      "text": "Sear for six seconds. Shear an Oilrich adult for amber tallow. Partly glazed rolls can be moved between plates."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Hoppers",
+      "text": "Feed rolls from above, remove cooked food below. Supply seared rolls above a plate and tallow from the side. Collect finished roasts below. With a hopper below the griddle, heat it with magma touching its side."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tiansuluo:shrimp_cake",
+      "text": "Players can eat it too. Feed an adult plush for 2 health and 15 trust."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tiansuluo:honey_pie",
+      "text": "Restores 2 health and grants 20 trust, enough to meet the hiring threshold."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tiansuluo:fish_wrap",
+      "text": "Restores 5 health and grants 15 trust. Pack some before an expedition."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Sharing",
+      "text": "All three meals share the normal 30-second gift cooldown. A credited gift reduces your score by 2. Braced workers receive comfort instead of trust. Wait if full or frightened."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tiansuluo:rotisserie",
+      "text": "Heat from below and add a stuffed roll. Roast for ten seconds. Removing the heat pauses rotation. Collect empty-handed or use hoppers above and below."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Chilled Cotton Sashimi",
+      "text": "Place a plate on ice, packed ice or blue ice. Add a stuffed roll and right-click with shears. Slicing costs one durability. Serve on any plate."
+    }
+  ]
+}

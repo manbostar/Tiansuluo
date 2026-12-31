@@ -1,0 +1,19 @@
+{
+  "name": "Four Meals",
+  "category": "tiansuluo:farm",
+  "icon": "minecraft:wheat",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "text": "Use wheat, carrots, beetroot, raw or baked potatoes, cooked cod or cooked salmon on a regular adult. Allow 1.5 seconds per meal. Each meal adds one stage.",
+      "item": "minecraft:wheat",
+      "title": "Feeding"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Lean, plump, fat, heavy, stuffed.$(br2)After three meals it moves at half speed. Four makes it sit for 15 seconds. A hit or a dip wakes it early and costs one cotton.$(br2)It can also nibble ripe crops, leaving seedlings.",
+      "title": "Full Belly"
+    }
+  ]
+}

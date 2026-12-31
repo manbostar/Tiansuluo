@@ -1,0 +1,31 @@
+{
+  "name": "Metal brace",
+  "category": "tiansuluo:farm",
+  "icon": "tiansuluo:metal_brace",
+  "sortnum": 17,
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "title": "Metal brace",
+      "text": "Hold for 2s on a free adult. A spring is sewn into the back over 6s. Tears persist until removal.",
+      "recipe": "tiansuluo:metal_brace"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Control box",
+      "text": "Mark the box and two barrels. 16 workers, barrels within 32 blocks. Use the box to open the $(l:crew)crew monitor$().",
+      "recipe": "tiansuluo:control_box"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Maintenance",
+      "text": "Stop and clear cargo. Repair restores 25. Sneak-use shears to remove the worn brace.",
+      "recipe": "tiansuluo:repair_kit"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Power and risk",
+      "text": "No power stops new loads. Power 1–14 moves 10, wear 1 per eight trips. Power 15 moves 16, wear 1 per trip. At 100 heat cool to 40. Rest or feed to lower resistance."
+    }
+  ]
+}

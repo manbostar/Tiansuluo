@@ -1,0 +1,20 @@
+{
+  "name": "剪毛与收棕棉",
+  "category": "tiansuluo:farm",
+  "icon": "tiansuluo:tiansuluo_fluff",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "text": "站着拿剪刀右键。小小收一团，普通成体收两团，肥胖及以上三团。头领不能剪。$(br2)小小变成浅桃色，成体是奶油色。吃两顿长回绒毛。",
+      "item": "tiansuluo:tiansuluo_fluff",
+      "title": "站着剪毛"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "text": "吃撑后先等十五秒，再每隔一分钟捡一次，最多收三份。$(br2)右键麦苗等作物能直接催熟，放进熔炉一份能烧十六件。",
+      "item": "tiansuluo:brown_cotton",
+      "title": "棕色棉花"
+    }
+  ]
+}

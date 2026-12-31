@@ -1,0 +1,22 @@
+{
+  "structures": [
+    {
+      "structure": "tiansuluo:river_fish",
+      "weight": 1
+    },
+    {
+      "structure": "tiansuluo:river_reeds",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 14269063,
+    "spacing": 7,
+    "separation": 4,
+    "exclusion_zone": {
+      "other_set": "tiansuluo:water_gate",
+      "chunk_count": 2
+    }
+  }
+}

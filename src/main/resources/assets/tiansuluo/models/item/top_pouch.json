@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": { "layer0": "tiansuluo:item/top_pouch" },
+  "overrides": [
+    { "predicate": { "tiansuluo:filled": 1 }, "model": "tiansuluo:item/top_pouch_full" }
+  ]
+}

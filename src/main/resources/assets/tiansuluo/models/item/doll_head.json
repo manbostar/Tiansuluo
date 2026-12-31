@@ -1,0 +1,20 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "tiansuluo:item/doll_head"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "tiansuluo:leader": 1
+      },
+      "model": "tiansuluo:item/leader_head"
+    },
+    {
+      "predicate": {
+        "tiansuluo:plain": 1
+      },
+      "model": "tiansuluo:item/tiansuluo_fluff"
+    }
+  ]
+}

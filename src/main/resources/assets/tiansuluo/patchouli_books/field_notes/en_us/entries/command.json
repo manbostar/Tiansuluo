@@ -1,0 +1,24 @@
+{
+  "name": "Taking Command",
+  "icon": "minecraft:iron_sword",
+  "category": "tiansuluo:river",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "To claim a manor, defeat the steward without freeing tenants. Bring its seal and usually four braces. Villagers go free."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Use the seal on your control box within eight blocks of the bell. Leave slots free. Power it for daytime wheat deliveries and keep the fields loaded."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Equip a sword and choose March. Nearby escorts prioritize your last hit for eight seconds. Players, bonded allies and owned pets are protected."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Big Tiansuluo within sixteen blocks defend a hurt peer. Lure one away for a duel."
+    }
+  ]
+}

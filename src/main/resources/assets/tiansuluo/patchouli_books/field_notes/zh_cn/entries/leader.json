@@ -1,0 +1,19 @@
+{
+  "name": "头领的纪念品",
+  "category": "tiansuluo:collection",
+  "icon": "tiansuluo:big_tiansuluo_rug",
+  "sortnum": 8,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "text": "击倒头领有四分之一机会获得地毯。留出 3×3 平地，让头朝向你。$(br2)要搬走就拆中间那一格。",
+      "item": "tiansuluo:big_tiansuluo_rug",
+      "title": "铺一块地毯"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "开启生物战利品时，头领还会留下陀螺制造核心和制鞭材料各一件。它们都能扛住爆炸，能做$(l:top)陀螺和鞭子$()。$(br2)地上的大号玩偶头要单独捡。看见它滚远了？先潜行，再靠近。",
+      "title": "还有两件"
+    }
+  ]
+}

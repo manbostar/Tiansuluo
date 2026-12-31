@@ -1,0 +1,24 @@
+{
+  "display": {
+    "icon": {
+      "item": "tiansuluo:shrimp_mash"
+    },
+    "title": {
+      "translate": "advancements.tiansuluo.shift.title"
+    },
+    "description": {
+      "translate": "advancements.tiansuluo.shift.description"
+    },
+    "frame": "goal",
+    "announce_to_chat": false
+  },
+  "parent": "tiansuluo:journey/card",
+  "criteria": {
+    "action": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 15
+  }
+}

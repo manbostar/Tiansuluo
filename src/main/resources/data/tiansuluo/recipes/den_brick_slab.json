@@ -1,0 +1,16 @@
+{
+  "category": "building",
+  "result": {
+    "item": "tiansuluo:den_brick_slab",
+    "count": 6
+  },
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "bbb"
+  ],
+  "key": {
+    "b": {
+      "item": "tiansuluo:den_bricks"
+    }
+  }
+}

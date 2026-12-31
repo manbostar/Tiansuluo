@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "tiansuluo:block/shrimp_mash_block"
+  }
+}

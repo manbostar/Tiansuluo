@@ -1,0 +1,19 @@
+{
+  "category": "building",
+  "result": {
+    "item": "tiansuluo:egg_glow",
+    "count": 4
+  },
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:torch"
+    },
+    {
+      "item": "tiansuluo:tiansuluo_fluff"
+    },
+    {
+      "item": "tiansuluo:nest_thatch"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "玩偶头图录",
+  "category": "tiansuluo:collection",
+  "icon": "tiansuluo:doll_head",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "text": "普通成体的兜帽小一圈，眼睛圆圆的。$(br2)最后一击达到 7 点伤害，或被爆炸打散时，留意滚出去的脑袋。",
+      "item": "tiansuluo:doll_head",
+      "title": "小天素罗玩偶头"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "text": "头领爆棉后，找眉毛下压的那颗大脑袋。背包里的图标几乎占满一格。$(br2)给展台多留点空。摆下再拆，拿回来的还是大号。",
+      "item": "tiansuluo:doll_head{BlockStateTag:{leader:\"true\"}}",
+      "title": "大天素罗玩偶头"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "先把手里的东西放下。潜行靠近，等半秒，空手右键捡起。$(br2)还在哭着蠕动？等眼睛失去高光再捡，约在第 12 秒。别等太久，没踢过的蠕动头约第 15 秒就消失了。",
+      "title": "怎么捡起来"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "小小的迷你头和焦黑残骸都不能收藏。$(br2)普通残骸约半分钟后消失，离开区块也会丢失。附近残骸过多时不会再生成新头。$(br2)摆好的头不会滚走。想$(l:roll)踢一脚$()，趁它还在地上滚！",
+      "title": "为何收不到"
+    }
+  ]
+}

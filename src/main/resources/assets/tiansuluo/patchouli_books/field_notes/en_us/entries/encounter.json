@@ -1,0 +1,34 @@
+{
+  "name": "In the Wild",
+  "category": "tiansuluo:field",
+  "icon": "tiansuluo:tiansuluo_spawn_egg",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "text": "Look for little groups in sunny plains, meadows and along rivers.",
+      "entity": "tiansuluo:tiansuluo",
+      "name": "Small Tiansuluo",
+      "rotate": false,
+      "default_rotation": 15
+    },
+    {
+      "type": "patchouli:entity",
+      "text": "A stern look is just a warning. It fights back when it or its flock is hit.",
+      "entity": "tiansuluo:big_tiansuluo",
+      "name": "Big Tiansuluo",
+      "rotate": false,
+      "default_rotation": 15
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Without a leader, a startled flock scatters.$(br2)An adult alone below 30% health bows until help arrives. Fire takes priority. Keep pens away from wooden buildings.",
+      "title": "Read the Flock"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "A leader rallies adults within 16 blocks. Watch your flanks as they split up.$(br2)When it leans back and angry particles appear, sidestep. You have about a second. Break sight behind cover to escape.",
+      "title": "Dodge the Blow"
+    }
+  ]
+}

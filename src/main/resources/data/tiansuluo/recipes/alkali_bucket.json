@@ -1,0 +1,19 @@
+{
+  "type": "tiansuluo:alkali_mixing",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:water_bucket"
+    },
+    {
+      "item": "minecraft:charcoal"
+    },
+    {
+      "item": "minecraft:bone_meal"
+    }
+  ],
+  "result": {
+    "item": "tiansuluo:alkali_bucket",
+    "count": 1
+  }
+}

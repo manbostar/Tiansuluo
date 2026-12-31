@@ -1,0 +1,42 @@
+{
+  "display": {
+    "icon": {
+      "item": "tiansuluo:flame_ring"
+    },
+    "title": {
+      "translate": "advancements.tiansuluo.blade.title"
+    },
+    "description": {
+      "translate": "advancements.tiansuluo.blade.description"
+    },
+    "frame": "goal",
+    "announce_to_chat": false
+  },
+  "parent": "tiansuluo:journey/whip",
+  "criteria": {
+    "obtain": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "tiansuluo:diamond_ring",
+              "tiansuluo:flame_ring"
+            ]
+          }
+        ],
+        "player": {
+          "type_specific": {
+            "type": "player",
+            "advancements": {
+              "tiansuluo:journey/root": true
+            }
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "experience": 15
+  }
+}

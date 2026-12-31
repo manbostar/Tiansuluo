@@ -1,0 +1,30 @@
+{
+  "name": "碎块与外壳",
+  "category": "tiansuluo:collection",
+  "icon": "tiansuluo:doll_fragment",
+  "sortnum": 7,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "text": "捡地上的碎块物品，右键摆放会随机出现脚、发卷等六种造型。拆下再摆可以换一种。$(br2)飞散的棉絮捡不起来。",
+      "item": "tiansuluo:doll_fragment",
+      "title": "碎块也能摆"
+    },
+    {
+      "type": "patchouli:crafting",
+      "text": "九块拼成布偶。敲一下会出声。搬走时双手留空，潜行右键。",
+      "recipe": "tiansuluo:doll_statue"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "text": "潜行空手右键，收下破损外壳。想取皮就换斧头，潜行右键空壳，摆好的壳也行。$(br2)一只空壳只能用一次。",
+      "item": "tiansuluo:torn_shell",
+      "title": "留壳还是取皮"
+    },
+    {
+      "type": "patchouli:crafting",
+      "text": "两个完整外皮能换一张皮革。斧头只处理空壳，活体剪毛请用剪刀。",
+      "recipe": "tiansuluo:hide_leather"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "category": "building",
+  "result": {
+    "item": "tiansuluo:bound_timber",
+    "count": 4
+  },
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "minecraft:logs"
+    },
+    {
+      "tag": "minecraft:logs"
+    },
+    {
+      "item": "tiansuluo:tiansuluo_fluff"
+    }
+  ]
+}

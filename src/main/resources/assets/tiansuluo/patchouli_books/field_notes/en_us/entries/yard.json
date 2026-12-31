@@ -1,0 +1,38 @@
+{
+  "name": "Fenced jobs",
+  "category": "tiansuluo:farm",
+  "icon": "minecraft:iron_hoe",
+  "sortnum": 18,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Mark a pen",
+      "text": "Build a level rectangle of fences, 4 to 19 blocks per side including corners. Close gates. Sneak-use a work card on opposite fence corners. Sneak-use in air to reset."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Give a tool",
+      "text": "Keep the adult inside. Hold the card in your main hand and a tool in your offhand. Confirm the job. Tools wear out. Stop to get yours back. Open gates, gaps or leaving the server pause work."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Farming",
+      "text": "After both corners, sneak-use an optional barrel inside. Stock wheat or beet seeds, carrots or potatoes. Hoes harvest first, replant, till and sow. Keep water nearby. Excess drops land on site."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Digging",
+      "text": "Picks mine stone, cobble and ores of the right tier. Shovels dig dirt, grass blocks, sand, gravel and clay. Workers clear the fence level and one above, leaving the floor and containers intact."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Sentry",
+      "text": "Swords swing at visible hostile mobs inside the fence. Sentries ignore enemies outside. The separate partner guard order retaliates when a monster hits you."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Staffing",
+      "text": "Hires and partners need 20 trust and one mash per five-minute shift. A finished task counts towards bonding. For braced workers select your own panel within 32 blocks of all four corners."
+    }
+  ]
+}
