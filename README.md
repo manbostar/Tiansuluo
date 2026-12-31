@@ -1,5 +1,7 @@
 # 天素罗 · 河上来了欧耶一向众
 
+[![主分支构建状态](https://github.com/manbostar/Tiansuluo/actions/workflows/build.yml/badge.svg?branch=main)](https://github.com/manbostar/Tiansuluo/actions/workflows/build.yml)
+
 **Minecraft Java 1.20.1　·　Forge　·　v0.43.6 群内测试**
 
 [**下载模组 JAR**](https://github.com/manbostar/Tiansuluo/releases/download/v0.43.6/tiansuluo-1.20.1-0.43.6.jar)　｜　[观看 89 秒更新介绍](https://github.com/manbostar/Tiansuluo/releases/download/v0.43.6/Tiansuluo-tour.mp4)　｜　[全部版本](https://github.com/manbostar/Tiansuluo/releases)
@@ -32,6 +34,10 @@
 
 <details>
 <summary>参与开发</summary>
+
+## 自动构建
+
+向 main 或 dev 推送代码、向这两个分支提交合并请求时，GitHub 会自动编译模组并检查 JAR。点击顶部徽章，选择成功的运行记录，在 Artifacts 下载测试包，解压后使用里面的 JAR。测试包保留 14 天。通过检查代表编译和文件校验成功，游戏内表现仍需实测。
 
 ## 本地开发
 
