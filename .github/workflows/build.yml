@@ -1,0 +1,45 @@
+name: Forge Build
+
+on:
+  push:
+    branches: [main, dev]
+  pull_request:
+    branches: [main, dev]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: forge-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+          cache: gradle
+      - name: Build Forge mod
+        run: ./gradlew --no-daemon build --stacktrace
+      - name: Check mod archive
+        shell: bash
+        run: |
+          jars=(build/libs/tiansuluo-1.20.1-*.jar)
+          test "${#jars[@]}" -eq 1
+          unzip -tq "${jars[0]}"
+          unzip -p "${jars[0]}" META-INF/mods.toml | grep 'modId="tiansuluo"'
+          sha256sum "${jars[0]}" >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Tiansuluo-Forge-1.20.1-${{ github.run_number }}
+          path: build/libs/tiansuluo-1.20.1-*.jar
+          if-no-files-found: error
+          retention-days: 14
